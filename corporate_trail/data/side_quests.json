@@ -1,0 +1,50 @@
+[
+  {
+    "id": "conference_talk",
+    "name": "Give a Conference Talk",
+    "description": "Present your work at an industry conference. High visibility, high energy cost — but the reputation boost and networking opportunities are significant.",
+    "time_cost": 2,
+    "resource_cost": {
+      "energy": 10
+    },
+    "reward": {
+      "reputation": 15,
+      "network": 2
+    }
+  },
+  {
+    "id": "blog_post",
+    "name": "Write a Blog Post",
+    "description": "Publish a thought leadership piece on the company blog. Low time investment for a solid reputation bump. Your manager will definitely share it on LinkedIn.",
+    "time_cost": 1,
+    "resource_cost": {},
+    "reward": {
+      "reputation": 10
+    }
+  },
+  {
+    "id": "take_course",
+    "name": "Take a Course",
+    "description": "Enroll in a professional development course. Costs time and budget, but unlocks additional response options for future events. Knowledge is power.",
+    "time_cost": 2,
+    "resource_cost": {
+      "budget": 15
+    },
+    "reward": {
+      "unlock_response_options": 1
+    }
+  },
+  {
+    "id": "mentor_someone",
+    "name": "Mentor Someone",
+    "description": "Take a junior colleague under your wing. Light time and energy commitment with solid returns in network growth and the warm feeling of helping others succeed.",
+    "time_cost": 1,
+    "resource_cost": {
+      "energy": 5
+    },
+    "reward": {
+      "network": 1,
+      "morale": 10
+    }
+  }
+]

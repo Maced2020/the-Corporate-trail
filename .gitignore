@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Hypothesis testing
+.hypothesis/
+
+# Pytest
+.pytest_cache/
+
+# Game save files (user-specific)
+*.corporate_trail_save.json
+*.corporate_trail_leaderboard.json
+
+# Kiro spec metadata
+.kiro/specs/**/.meta.json

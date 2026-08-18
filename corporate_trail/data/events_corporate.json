@@ -1,0 +1,461 @@
+{
+  "events": [
+    {
+      "id": "org_reorg_team_dissolved",
+      "name": "The Great Reorg",
+      "category": "organizational",
+      "description": "A company-wide email drops at 4:47 PM on Friday: 'Exciting organizational changes!' Your entire team has been dissolved and redistributed across three departments you've never heard of. Your new manager's Slack status is 'figuring things out.'",
+      "choices": [
+        {
+          "description": "Network aggressively to land on the best new team",
+          "primary_outcome": {"network": 2, "energy": -10, "reputation": 5},
+          "secondary_outcome": {"network": -1, "energy": -15, "morale": -10},
+          "primary_narrative": "Your aggressive networking paid off. You landed on the team with the best projects and a manager who actually responds to Slack messages within the hour.",
+          "secondary_narrative": "Your networking came across as desperate musical chairs. People started avoiding your 'quick coffee chats.' You ended up on the leftover team nobody wanted."
+        },
+        {
+          "description": "Keep your head down and wait for the dust to settle",
+          "primary_outcome": {"morale": -10, "energy": 5, "reputation": -5},
+          "secondary_outcome": {"morale": -20, "reputation": -15, "budget": -10},
+          "primary_narrative": "The dust settled and you're still employed, which is more than some can say. Your new team is fine. Not great. Fine. Corporate survival mode engaged.",
+          "secondary_narrative": "While you waited, all the good positions filled up. You're now reporting to someone two levels below your old manager, working on a project that was already failing before you joined."
+        },
+        {
+          "description": "Volunteer to lead the transition committee",
+          "primary_outcome": {"reputation": 15, "energy": -20, "morale": -5},
+          "secondary_outcome": {"reputation": -10, "energy": -25, "morale": -15},
+          "primary_narrative": "You became the face of the reorg. Exhausting, but leadership remembers who stepped up during chaos. Your name is in every transition doc. Visibility achieved.",
+          "secondary_narrative": "You led the transition committee and absorbed everyone's anger about the reorg. You became the messenger everyone wanted to shoot. Burnout arrived three weeks early."
+        },
+        {
+          "description": "Close your laptop and go for a long bathroom break",
+          "primary_outcome": {"reputation": -10, "morale": -5, "energy": -5},
+          "secondary_outcome": {"reputation": -15, "morale": -15, "network": -1},
+          "primary_narrative": "Your 45-minute bathroom break was the most productive self-care decision you've made this quarter. The reorg panic continued without you. Some fires don't need your water.",
+          "secondary_narrative": "Your extended absence during the chaos was noticed by the new org's leadership. 'Where were they during the transition?' became a question with no good answer."
+        }
+      ],
+      "difficulty_level": 3,
+      "scene_key": "event/empty_floor"
+    },
+    {
+      "id": "org_acquisition_nothing_changes",
+      "name": "Acquisition: Nothing Will Change™",
+      "category": "organizational",
+      "description": "The CEO sends a cheerful all-hands video announcing the company has been acquired. 'Nothing will change!' they promise, as the new parent company's HR team is already in the building measuring office space and counting heads.",
+      "choices": [
+        {
+          "description": "Start networking with the acquiring company's people",
+          "primary_outcome": {"network": 2, "reputation": 5, "energy": -10},
+          "secondary_outcome": {"network": 3, "reputation": 10, "budget": 10},
+          "primary_narrative": "You connected with three people from the parent company over coffee. They shared intel about what's actually changing. Knowledge is power, and you're now powered up.",
+          "secondary_narrative": "Your networking with the new company's team impressed their leadership so much they fast-tracked you for a cross-team initiative. Sometimes being early to the party pays double."
+        },
+        {
+          "description": "Update your resume and start interviewing quietly",
+          "primary_outcome": {"morale": 10, "energy": -10, "reputation": -5},
+          "secondary_outcome": {"morale": -5, "reputation": -15, "energy": -15},
+          "primary_narrative": "Your resume hit the market and three recruiters responded within a week. Even if you stay, knowing you have options is the best sleep aid money can't buy.",
+          "secondary_narrative": "Your interview prep was spotted — you took a 'dentist appointment' in a suit. Your manager connected the dots. The retention conversation that followed was deeply uncomfortable."
+        },
+        {
+          "description": "Embrace the change and volunteer for integration tasks",
+          "primary_outcome": {"reputation": 10, "budget": 10, "energy": -15},
+          "secondary_outcome": {"reputation": -5, "energy": -20, "morale": -10},
+          "primary_narrative": "Your integration work made you indispensable to both sides. The acquiring company specifically asked for you on the transition team. Job security through usefulness.",
+          "secondary_narrative": "You embraced the change so hard you burned out coordinating between two incompatible cultures. The integration is a mess and somehow you're accountable for the gaps."
+        },
+        {
+          "description": "Negotiate a retention bonus before the dust settles",
+          "primary_outcome": {"budget": 20, "reputation": -5, "morale": 5},
+          "secondary_outcome": {"budget": -10, "reputation": -15, "morale": -10},
+          "requires_reputation": 50,
+          "primary_narrative": "You asked at exactly the right time. They needed you to stay through the transition. The retention bonus landed in your account like a golden parachute you'll never need to open.",
+          "secondary_narrative": "Your retention bonus ask was denied — 'we can't set that precedent.' Now leadership knows you were thinking about leaving. The trust metric just took a hit."
+        }
+      ],
+      "difficulty_level": 4,
+      "scene_key": "event/empty_floor"
+    },
+    {
+      "id": "org_layoffs_survivors_guilt",
+      "name": "Layoff Lottery",
+      "category": "organizational",
+      "description": "Slack channels are going dark. Calendar invites titled 'Quick Sync' are appearing from HR. People are walking out with boxes. You survived this round, but your team just lost half its headcount and somehow inherited three new projects.",
+      "choices": [
+        {
+          "description": "Step up and absorb the extra workload to prove your value",
+          "primary_outcome": {"reputation": 15, "energy": -25, "morale": -10},
+          "secondary_outcome": {"reputation": 5, "energy": -30, "morale": -20},
+          "primary_narrative": "You took on three people's worth of work and somehow didn't collapse. Leadership sees you as a 'force multiplier.' Your therapist sees you as a 'future patient.'",
+          "secondary_narrative": "You absorbed the workload until you couldn't. Deadlines slipped, quality dropped, and you learned that proving your value through self-destruction has diminishing returns."
+        },
+        {
+          "description": "Push back on scope — you can't do three people's jobs",
+          "primary_outcome": {"morale": 5, "energy": -5, "reputation": -10},
+          "secondary_outcome": {"morale": -10, "reputation": -20, "budget": -10},
+          "primary_narrative": "You said no and meant it. Some projects got deprioritized. Your boundaries held. Leadership called it 'realistic assessment.' You called it sanity preservation.",
+          "secondary_narrative": "Your pushback was labeled 'not stepping up during a critical time.' The projects landed on you anyway, plus a note in your file about 'growth areas in resilience.'"
+        },
+        {
+          "description": "Rally the survivors and propose a realistic prioritization plan",
+          "primary_outcome": {"reputation": 10, "morale": 5, "network": 1},
+          "secondary_outcome": {"reputation": -5, "energy": -15, "morale": -5},
+          "primary_narrative": "Your triage plan gave the shell-shocked team direction. People rallied around the framework. Leadership approved the priorities. You turned chaos into something manageable.",
+          "secondary_narrative": "Your plan was good but the emotional weight of the layoffs made coordination impossible. Half the team was too demoralized to engage. The plan exists on paper only."
+        },
+        {
+          "description": "Put your headphones on and pretend you didn't see the Slack messages",
+          "primary_outcome": {"reputation": -10, "morale": -10, "energy": -5},
+          "secondary_outcome": {"reputation": -20, "morale": -15, "network": -1},
+          "primary_narrative": "You disappeared into your headphones while colleagues cleaned out their desks around you. The survivor's guilt hit at 3 AM. The noise-canceling couldn't cancel that.",
+          "secondary_narrative": "Your emotional unavailability during the layoffs was noticed by everyone. The remaining team bonded over shared grief — without you. You're an outsider on your own team now."
+        }
+      ],
+      "difficulty_level": 4,
+      "scene_key": "event/empty_floor"
+    },
+    {
+      "id": "org_pivot_to_ai",
+      "name": "Pivot to AI",
+      "category": "organizational",
+      "description": "Leadership watched one TED talk and now everything is AI. Your roadmap has been scrapped. The new mandate: 'Make it AI-powered.' Your product is a physical stapler. The deadline is two weeks.",
+      "choices": [
+        {
+          "description": "Slap a chatbot on the landing page and call it AI-enabled",
+          "primary_outcome": {"reputation": 5, "morale": -5, "budget": -10},
+          "secondary_outcome": {"reputation": 15, "morale": 5, "budget": -5},
+          "primary_narrative": "Your chatbot answers three questions about staplers. Leadership called it 'a great first step.' The bar was underground and you still cleared it. This is fine.",
+          "secondary_narrative": "Your chatbot went viral on Twitter as an example of 'AI washing.' The CEO retweeted it unironically. Somehow this counts as a win. The internet is confused."
+        },
+        {
+          "description": "Write a detailed memo explaining why this doesn't make sense",
+          "primary_outcome": {"reputation": -10, "morale": 10, "energy": -5},
+          "secondary_outcome": {"reputation": 10, "morale": 15, "energy": -10},
+          "primary_narrative": "Your memo was logical, well-argued, and completely ignored. Leadership said 'noted' and proceeded with the AI pivot anyway. But you sleep well knowing you tried.",
+          "secondary_narrative": "Your memo actually landed. A VP read it and said 'wait, this IS a stapler.' The AI mandate was quietly walked back. You saved everyone from a two-week death march through logic alone."
+        },
+        {
+          "description": "Enroll in a crash course and genuinely try to integrate ML",
+          "primary_outcome": {"energy": -20, "reputation": 10, "budget": -15},
+          "secondary_outcome": {"energy": -25, "reputation": -5, "morale": -10},
+          "primary_narrative": "You built a model that predicts optimal staple placement. It's technically ML. It's technically useless. But the demo impressed leadership and you learned TensorFlow. Net positive.",
+          "secondary_narrative": "You spent two weeks learning ML and the model you built was worse than random chance. The demo crashed. Leadership said 'let's table this.' Your crash course was a crash landing."
+        },
+        {
+          "description": "Quietly job-search for a company that hasn't lost its mind",
+          "primary_outcome": {"morale": 10, "network": 1, "reputation": -5},
+          "secondary_outcome": {"morale": 5, "network": 2, "reputation": -10},
+          "primary_narrative": "You started interviewing at companies with sane product strategies. Even if you stay, knowing the exit exists is deeply calming. Your LinkedIn DMs are flourishing.",
+          "secondary_narrative": "Your job search connected you with two companies that are also pivoting to AI. The madness is everywhere. But the recruiter conversations gave you perspective and options."
+        }
+      ],
+      "difficulty_level": 2,
+      "scene_key": "event/empty_floor"
+    },
+    {
+      "id": "org_rto_mandate",
+      "name": "Return to Office: The Reckoning",
+      "category": "organizational",
+      "description": "After two years of 'remote-first culture,' an executive memo lands: mandatory return to office, five days a week. Your commute is 90 minutes each way. The office has been converted to hot-desking. Your old desk is now a 'collaboration zone.'",
+      "choices": [
+        {
+          "description": "Comply cheerfully and show up early to snag a good desk",
+          "primary_outcome": {"morale": -15, "energy": -15, "reputation": 10},
+          "secondary_outcome": {"morale": -10, "energy": -10, "reputation": 15},
+          "primary_narrative": "You showed up at 7 AM with a smile and claimed the desk by the window. Your soul died a little with each commute, but leadership marked you as 'culture champion.' Worth it? Maybe not.",
+          "secondary_narrative": "Your cheerful compliance was noticed by the CEO directly. You got a shoutout in the all-hands for 'embracing the return.' Your commute still exists but now you're the poster child for RTO."
+        },
+        {
+          "description": "Organize a petition with coworkers pushing for hybrid",
+          "primary_outcome": {"network": 1, "morale": 5, "reputation": -10},
+          "secondary_outcome": {"network": 2, "morale": 10, "reputation": -20},
+          "primary_narrative": "Your petition gathered 200 signatures. Leadership said they'd 'consider feedback.' The mandate didn't change, but you're now the union organizer people whisper about.",
+          "secondary_narrative": "Your petition went viral internally and reached the board. The policy got revised to three days. You're a hero to many but leadership has marked you as 'a voice of dissent.'"
+        },
+        {
+          "description": "Show up three days and work from the parking lot the other two",
+          "primary_outcome": {"morale": 5, "energy": -5, "reputation": -5},
+          "secondary_outcome": {"morale": -5, "reputation": -15, "energy": -10},
+          "primary_narrative": "Your creative interpretation of 'in office' technically includes the parking lot. The WiFi reaches your car. You badge in, then disappear. Modern problems, modern solutions.",
+          "secondary_narrative": "Facilities noticed your badge-in patterns don't match the occupancy sensors. An email from your manager with the subject 'Quick question about your schedule' appeared. Busted."
+        },
+        {
+          "description": "Request a medical accommodation for remote work",
+          "primary_outcome": {"morale": 10, "energy": 5, "reputation": -10},
+          "secondary_outcome": {"morale": -5, "reputation": -20, "energy": -10},
+          "primary_narrative": "Your accommodation was approved. You work from home while everyone else commutes. The side-eyes in Zoom meetings are palpable but your ergonomic setup is chef's kiss.",
+          "secondary_narrative": "Your accommodation request was denied. HR said it didn't meet the threshold. Now leadership knows you tried to get out of RTO. Your 'team player' rating just dropped."
+        }
+      ],
+      "difficulty_level": 2,
+      "scene_key": "event/empty_floor"
+    },
+    {
+      "id": "org_hot_desking_mandate",
+      "name": "Hot-Desking: Musical Chairs Edition",
+      "category": "organizational",
+      "description": "Facilities just removed all personal items from desks. Going forward, you sit wherever there's space. Your ergonomic chair you brought from home? 'Non-standard equipment.' The CEO's office, however, remains unchanged.",
+      "choices": [
+        {
+          "description": "Arrive at 6 AM every day to claim the one good spot",
+          "primary_outcome": {"energy": -15, "morale": -5, "reputation": 5},
+          "secondary_outcome": {"energy": -20, "morale": -10, "reputation": -5},
+          "primary_narrative": "You've become the dawn patrol champion. The corner spot with natural light and a working monitor is yours by squatter's rights. Your sleep schedule is destroyed but your desk is premium.",
+          "secondary_narrative": "You arrived at 6 AM for a week straight until someone started arriving at 5:45. The desk arms race escalated until you were both zombies fighting over an outlet. Nobody won."
+        },
+        {
+          "description": "Expense a portable monitor and work from the quiet floor",
+          "primary_outcome": {"budget": -10, "morale": 5, "energy": 5},
+          "secondary_outcome": {"budget": -15, "morale": -5, "reputation": -5},
+          "primary_narrative": "Your portable setup makes you location-independent within the building. The quiet floor is your sanctuary. You've optimized hot-desking into something almost bearable.",
+          "secondary_narrative": "Your expense claim for the portable monitor was flagged as 'non-essential.' Finance denied it. You bought it anyway out of pocket. Your personal budget took the hit for your sanity."
+        },
+        {
+          "description": "Turn it into a networking opportunity — sit with new people daily",
+          "primary_outcome": {"network": 2, "morale": -5, "energy": -10},
+          "secondary_outcome": {"network": 1, "morale": -10, "energy": -15},
+          "primary_narrative": "You turned forced displacement into forced connections. You've met people from five different teams. One of them might be useful someday. Introvert energy reserves: critical.",
+          "secondary_narrative": "Your 'networking through seating' strategy exhausted you. Every day was a new set of small talk. By Friday you couldn't remember anyone's name or what they worked on."
+        },
+        {
+          "description": "Work from the coffee shop across the street and hope nobody notices",
+          "primary_outcome": {"reputation": -10, "budget": -5, "morale": -5},
+          "secondary_outcome": {"reputation": -15, "energy": -10, "morale": -10},
+          "primary_narrative": "You're spending $7/day on lattes to justify your seat. Your badge shows you entering the building, then nothing. The baristas know your name. Your manager doesn't know your location.",
+          "secondary_narrative": "Your manager walked into the coffee shop for their afternoon latte and found you deep in a Zoom call, headphones on, clearly 'in the office.' The eye contact was devastating."
+        }
+      ],
+      "difficulty_level": 1,
+      "scene_key": "event/empty_floor"
+    },
+    {
+      "id": "pol_credit_stolen",
+      "name": "The Idea Thief",
+      "category": "political",
+      "description": "You watch in real-time as your coworker presents YOUR proposal to leadership — the one you shared in a 'brainstorming session' last week. They even used your slides. Leadership is nodding approvingly. Your name appears nowhere.",
+      "choices": [
+        {
+          "description": "Speak up in the meeting and claim your work",
+          "primary_outcome": {"reputation": 10, "morale": 10, "network": -1},
+          "secondary_outcome": {"reputation": -15, "morale": -10, "network": -2},
+          "primary_narrative": "You interrupted with 'Actually, I'd like to add context since this was my original proposal.' The room went silent. Leadership connected the dots. Your coworker's smile froze solid.",
+          "secondary_narrative": "Your interruption came across as aggressive and territorial. Leadership said 'let's discuss ownership offline.' Both you and your coworker now look petty. Lose-lose."
+        },
+        {
+          "description": "Send a follow-up email with 'additional context' and your original timestamps",
+          "primary_outcome": {"reputation": 15, "morale": 5, "energy": -5},
+          "secondary_outcome": {"reputation": 5, "morale": -5, "energy": -10},
+          "primary_narrative": "Your follow-up email casually included creation dates and your original doc link. Leadership noticed the timeline. Your coworker got a quiet talking-to. Justice, corporate style.",
+          "secondary_narrative": "Your email was noted but nobody acted on it. The project proceeded under your coworker's name. Your timestamps live in an email thread nobody will reopen. Documented but unresolved."
+        },
+        {
+          "description": "Let it go — you'll get credit next time (you won't)",
+          "primary_outcome": {"morale": -15, "energy": 5, "reputation": -10},
+          "secondary_outcome": {"morale": -20, "reputation": -15, "energy": -5},
+          "primary_narrative": "You let it go and the resentment settled into your bones like corporate arthritis. Your coworker got the project lead role. You watched from the sidelines. This is fine.",
+          "secondary_narrative": "You let it go, and your coworker did it again the next month. Twice. You've become a renewable resource of unattributed ideas. Your motivation is in the negatives."
+        },
+        {
+          "description": "Confront them privately and demand public acknowledgment",
+          "primary_outcome": {"reputation": 5, "morale": 10, "network": -1},
+          "secondary_outcome": {"reputation": -10, "morale": -5, "network": -2},
+          "primary_narrative": "You cornered them after the meeting. They stammered an excuse about 'building on your ideas.' They CC'd you on the next email as 'co-contributor.' It's something.",
+          "secondary_narrative": "Your confrontation escalated. They denied it, got defensive, and now there's visible tension that the whole team can feel. HR might get involved. Coffee breaks are awkward."
+        }
+      ],
+      "difficulty_level": 3,
+      "scene_key": "event/hallway_whispers"
+    },
+    {
+      "id": "pol_thrown_under_bus",
+      "name": "Under the Bus You Go",
+      "category": "political",
+      "description": "In a leadership review, your manager casually mentions that the Q3 miss was 'primarily driven by delays on your workstream.' This is news to you, considering the delay was caused by a vendor they chose. The room turns to look at you.",
+      "choices": [
+        {
+          "description": "Calmly present the timeline showing the actual root cause",
+          "primary_outcome": {"reputation": 10, "morale": -5, "energy": -10},
+          "secondary_outcome": {"reputation": -10, "morale": -15, "network": -1},
+          "primary_narrative": "You pulled up the project timeline and calmly showed the vendor dependency. Leadership nodded. Your manager's face went through five stages of regret. Facts don't care about blame-shifting.",
+          "secondary_narrative": "Your timeline defense was solid but your manager doubled down. 'We should have planned around the vendor risk.' Now it's your word against theirs. Leadership is 'looking into it.'"
+        },
+        {
+          "description": "Take the hit publicly, then document everything for later",
+          "primary_outcome": {"reputation": -10, "morale": -10, "energy": -5},
+          "secondary_outcome": {"reputation": -5, "morale": -5, "network": 1},
+          "primary_narrative": "You absorbed the blame with grace. Your manager owes you one now. You're documenting everything for the performance review conversation. Playing the long game hurts today.",
+          "secondary_narrative": "You took the hit but your graciousness caught the VP's attention. After the meeting, they pulled you aside: 'I know that wasn't entirely fair. I'm watching.' An unexpected ally emerged."
+        },
+        {
+          "description": "Escalate to your skip-level with receipts after the meeting",
+          "primary_outcome": {"reputation": 15, "network": -1, "morale": 5},
+          "secondary_outcome": {"reputation": -5, "network": -2, "morale": -15},
+          "primary_narrative": "Your skip-level reviewed your evidence and had a 'coaching conversation' with your manager. The narrative changed in the next review. Going over heads works — once.",
+          "secondary_narrative": "Your escalation backfired. The skip-level forwarded your email to your manager saying 'can you two sort this out?' Now your manager knows you went above them. Trust level: zero."
+        },
+        {
+          "description": "Stare at your laptop and say nothing for the rest of the meeting",
+          "primary_outcome": {"reputation": -10, "morale": -10, "energy": -5},
+          "secondary_outcome": {"reputation": -15, "morale": -20, "network": -1},
+          "primary_narrative": "You said nothing. The meeting continued. The blame stuck. You sat in silence while your reputation took a hit you didn't deserve. Your laptop screen blurred through the frustration.",
+          "secondary_narrative": "Your silence was interpreted as acceptance of responsibility. The meeting notes read 'team aligned on root cause.' You're now the official owner of someone else's failure."
+        }
+      ],
+      "difficulty_level": 3,
+      "scene_key": "event/hallway_whispers"
+    },
+    {
+      "id": "pol_secret_slack_channel",
+      "name": "The Secret Slack Channel",
+      "category": "political",
+      "description": "You get an invite to a private Slack channel called '#real-talk-no-execs.' Inside: candid discussions about upcoming layoffs, who's getting promoted, and which projects are actually getting funded. Also, extremely spicy memes about the CEO.",
+      "choices": [
+        {
+          "description": "Lurk quietly and absorb the intelligence",
+          "primary_outcome": {"network": 1, "morale": 5, "reputation": 0},
+          "secondary_outcome": {"network": 2, "morale": 10, "reputation": 5},
+          "primary_narrative": "You lurked like a corporate spy. The intel about upcoming changes helped you position yourself perfectly. Knowledge consumed, fingerprints left nowhere.",
+          "secondary_narrative": "Your lurking paid off unexpectedly — the channel revealed which projects were getting funded next quarter. You aligned your work accordingly. Quiet intelligence wins."
+        },
+        {
+          "description": "Actively participate and share your own intel",
+          "primary_outcome": {"network": 2, "morale": 10, "reputation": -5},
+          "secondary_outcome": {"network": 1, "morale": -10, "reputation": -20},
+          "primary_narrative": "You became a trusted voice in the underground network. The memes were excellent. The intel was better. Just one leaked screenshot away from disaster, but so far so good.",
+          "secondary_narrative": "Someone in the channel was a mole. Your spicy hot take about the VP's strategy made it to the VP's desk. The words 'lack of judgment' appeared in your next review."
+        },
+        {
+          "description": "Leave immediately — this feels like a trap",
+          "primary_outcome": {"morale": -5, "reputation": 5, "network": -1},
+          "secondary_outcome": {"morale": 5, "reputation": 10, "network": 0},
+          "primary_narrative": "You left the channel immediately. It was probably fine, but your corporate paranoia kept you safe. The people who stayed eventually got caught. Your instinct was right.",
+          "secondary_narrative": "You left and the channel continued without incident for months. But when leadership eventually discovered it, you were clean. Your name appeared on zero screenshots. Playing it safe won."
+        },
+        {
+          "description": "Screenshot everything for leverage later",
+          "primary_outcome": {"reputation": -5, "morale": 5, "budget": 10},
+          "secondary_outcome": {"reputation": -25, "morale": -20, "network": -3},
+          "primary_narrative": "Your screenshot collection is a insurance policy. You haven't used it, but knowing you could is a quiet comfort. Corporate mutually assured destruction, pocket-sized.",
+          "secondary_narrative": "Your screenshots were discovered when IT did a device audit. The channel members found out. You're now the most distrusted person on the floor. Nobody shares anything near you."
+        }
+      ],
+      "difficulty_level": 2,
+      "scene_key": "event/hallway_whispers"
+    },
+    {
+      "id": "pol_board_presentation",
+      "name": "Board Presentation: T-Minus 24 Hours",
+      "category": "political",
+      "description": "Your VP's VP just pinged you: 'Hey, can you present our team's results to the board tomorrow? I have a conflict.' The conflict is a golf game. You have 24 hours to prepare a presentation for people who control your company's future.",
+      "choices": [
+        {
+          "description": "Pull an all-nighter and deliver a flawless presentation",
+          "primary_outcome": {"reputation": 20, "energy": -25, "morale": -10},
+          "secondary_outcome": {"reputation": 10, "energy": -20, "morale": -15},
+          "primary_narrative": "You delivered a board-level presentation on zero sleep and maximum coffee. The board chair said 'impressive.' Your VP's VP sent a 'thanks!' text from the golf course. Legend status unlocked.",
+          "secondary_narrative": "You pulled the all-nighter but exhaustion showed. The presentation was good, not great. The board said 'thanks' and moved on. You sacrificed a night of sleep for a footnote in the minutes."
+        },
+        {
+          "description": "Delegate slides to your team and focus on the talking points",
+          "primary_outcome": {"reputation": 10, "energy": -10, "network": 1},
+          "secondary_outcome": {"reputation": -5, "energy": -15, "morale": -10},
+          "primary_narrative": "Your team rallied. The slides were crisp, your talking points were sharp. The board engaged. You showed leadership skills by not doing everything yourself. Ironic but effective.",
+          "secondary_narrative": "Your team's slides had inconsistencies you didn't catch. A board member asked about a number that didn't match page 3. You tap-danced through it but the moment haunts you."
+        },
+        {
+          "description": "Politely decline — this is above your pay grade",
+          "primary_outcome": {"morale": 5, "reputation": -15, "energy": 5},
+          "secondary_outcome": {"morale": -5, "reputation": -10, "energy": 0},
+          "primary_narrative": "You declined and your VP's VP said 'understood.' They found someone else. You kept your evening free and your stress low. But the opportunity passed to someone who said yes.",
+          "secondary_narrative": "Your decline was noted without drama. But the person who said yes crushed it and got visibility you'll never have. The regret hit around 3 PM the next day."
+        },
+        {
+          "description": "Reply 'just seeing this!' tomorrow morning after the meeting",
+          "primary_outcome": {"reputation": -12, "energy": -5, "morale": -5},
+          "secondary_outcome": {"reputation": -20, "morale": -15, "network": -1},
+          "primary_narrative": "Your 'just seeing this' at 10 AM fooled nobody. The meeting was at 9. Your VP's VP handled it themselves, poorly, and remembers who wasn't there to help.",
+          "secondary_narrative": "Your delayed response forced a scramble that made the whole team look bad. The board presentation was mediocre. Your VP's VP's expression in your next meeting said everything words didn't."
+        }
+      ],
+      "difficulty_level": 4,
+      "scene_key": "event/hallway_whispers"
+    },
+    {
+      "id": "pol_startup_poaches_team",
+      "name": "The Great Poaching",
+      "category": "political",
+      "description": "A well-funded startup has been quietly recruiting your team members. Three people resigned this week. The startup's recruiter just slid into YOUR DMs with an offer that's 40% more than your current comp. Your manager is panicking.",
+      "choices": [
+        {
+          "description": "Take the meeting — at minimum it's leverage for a raise",
+          "primary_outcome": {"budget": 15, "morale": 10, "reputation": -5},
+          "secondary_outcome": {"budget": 5, "morale": 5, "reputation": -15},
+          "primary_narrative": "You took the meeting and used the offer to negotiate a raise. HR matched 80% of it to keep you. Sometimes loyalty is just unexplored leverage.",
+          "secondary_narrative": "You took the meeting and word got back. Your manager's panic turned to betrayal. They counter-offered but the relationship is now transactional. The trust bridge burned."
+        },
+        {
+          "description": "Stay loyal and help your manager rebuild the team",
+          "primary_outcome": {"reputation": 15, "network": -2, "morale": -5},
+          "secondary_outcome": {"reputation": 10, "network": -1, "morale": -10},
+          "primary_narrative": "You stayed and became the anchor of the rebuilding effort. Your manager's gratitude was genuine. Loyalty has a price — watching friends leave — but also a compound interest.",
+          "secondary_narrative": "You stayed loyal while your friends left for better pay. The rebuilding is slow and thankless. Your manager says 'I appreciate you' in a tone that doesn't feel like enough."
+        },
+        {
+          "description": "Use the offer to negotiate a counter-offer and promotion path",
+          "primary_outcome": {"budget": 20, "reputation": 5, "morale": 10},
+          "secondary_outcome": {"budget": -5, "reputation": -20, "morale": -15},
+          "primary_narrative": "You played the cards perfectly. Counter-offer accepted: title bump, raise, and a promotion timeline in writing. Your manager signed it with the enthusiasm of someone who had no choice.",
+          "secondary_narrative": "Your negotiation backfired. They called your bluff: 'If you want to leave, we understand.' No counter. No promotion path. Now you have to decide if you actually want that startup job."
+        },
+        {
+          "description": "Quietly explore but don't commit either way yet",
+          "primary_outcome": {"morale": 5, "network": 1, "energy": -5},
+          "secondary_outcome": {"morale": -5, "reputation": -10, "energy": -10},
+          "primary_narrative": "You kept your options open without making waves. A few calls, a few chats, no decisions. Having a backup plan reduced your stress by 40% even without using it.",
+          "secondary_narrative": "Your quiet exploration wasn't quiet enough. A mutual connection mentioned your name. Now both companies think you're playing games. The indecision became its own reputation."
+        }
+      ],
+      "difficulty_level": 3,
+      "scene_key": "event/hallway_whispers"
+    },
+    {
+      "id": "pol_ceo_cc_complaint",
+      "name": "Reply-All Catastrophe",
+      "category": "political",
+      "description": "Someone CC'd the CEO on a complaint about your project's timeline. The email chain — which you weren't originally on — contains increasingly heated messages blaming your team. The CEO replied with a single word: 'Discuss.'",
+      "choices": [
+        {
+          "description": "Reply-all with a calm, data-backed defense of your timeline",
+          "primary_outcome": {"reputation": 10, "energy": -10, "morale": -5},
+          "secondary_outcome": {"reputation": -5, "energy": -15, "morale": -15},
+          "primary_narrative": "Your reply was surgical: dates, dependencies, and delivery milestones. The CEO replied 'Thanks for the clarity.' The complainant went quiet. Data wins email wars.",
+          "secondary_narrative": "Your data-backed reply triggered a reply-all war. The thread hit 30 messages. The CEO muted it. Everyone looks bad now, including you. Reply-all: where careers go to die."
+        },
+        {
+          "description": "Take it offline — schedule a meeting with the complainant directly",
+          "primary_outcome": {"reputation": 5, "network": 1, "morale": 5},
+          "secondary_outcome": {"reputation": -5, "network": -1, "morale": -10},
+          "primary_narrative": "You messaged them directly: 'Let's sort this out over coffee.' The meeting was productive. The follow-up email to the CEO said 'resolved.' Maturity wins.",
+          "secondary_narrative": "Your attempt to go offline was rejected. 'I want this documented,' they replied — to all. Your olive branch was publicly declined. The CEO is still watching."
+        },
+        {
+          "description": "Loop in your manager and let them handle the executive attention",
+          "primary_outcome": {"morale": 5, "energy": 5, "reputation": -10},
+          "secondary_outcome": {"morale": -10, "reputation": -15, "energy": -5},
+          "primary_narrative": "Your manager stepped in and handled the CEO's attention. That's literally their job. You stayed out of the blast radius and focused on actual work. Delegation upward: underrated.",
+          "secondary_narrative": "Your manager was annoyed you didn't handle it yourself. 'I shouldn't need to babysit email threads,' they said. The CEO noticed you weren't in the conversation. Invisible isn't always good."
+        },
+        {
+          "description": "Archive the email and pretend your inbox is broken",
+          "primary_outcome": {"reputation": -12, "morale": -8, "energy": -5},
+          "secondary_outcome": {"reputation": -18, "morale": -15, "network": -1},
+          "primary_narrative": "You archived it and the thread died naturally after three days. Nobody followed up with you specifically. Sometimes problems solve themselves if you ignore them hard enough.",
+          "secondary_narrative": "The CEO asked your manager 'Did they see this?' Your manager said 'I'll check.' The 'quick chat' that followed was decidedly not quick. Avoidance has a shelf life."
+        }
+      ],
+      "difficulty_level": 3,
+      "scene_key": "event/hallway_whispers"
+    }
+  ]
+}

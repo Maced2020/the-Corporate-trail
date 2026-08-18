@@ -1,0 +1,290 @@
+[
+  {
+    "id": "advice_001",
+    "coworker_name": "Brenda from Accounting",
+    "dialogue": "Keep your reputation above 60 if you want that promotion. I've seen people stuck at the same level for years because leadership doesn't know their name.",
+    "career_level": 1,
+    "is_misleading": false,
+    "hints_at": "promotion_criteria"
+  },
+  {
+    "id": "advice_002",
+    "coworker_name": "Chad from Sales",
+    "dialogue": "Bro, just go all-in on crunch mode. Sleep is for people who don't want corner offices. I haven't seen my family in three weeks and I feel GREAT.",
+    "career_level": "any",
+    "is_misleading": true,
+    "hints_at": null
+  },
+  {
+    "id": "advice_003",
+    "coworker_name": "Priya from Engineering",
+    "dialogue": "I heard the quarterly planning meeting is going to be intense this cycle. They're asking everyone to justify their headcount. Make sure your budget isn't running on fumes.",
+    "career_level": 1,
+    "is_misleading": false,
+    "hints_at": "landmark_quarterly_planning"
+  },
+  {
+    "id": "advice_004",
+    "coworker_name": "Dave the Intern",
+    "dialogue": "I read on Reddit that if you keep your network above 6, the reorgs basically can't touch you. Something about being too connected to fire.",
+    "career_level": 1,
+    "is_misleading": false,
+    "hints_at": "landmark_challenge"
+  },
+  {
+    "id": "advice_005",
+    "coworker_name": "Vanessa from Marketing",
+    "dialogue": "Between you and me, the CEO is going to announce a pivot next all-hands. The organizational events are about to get wild. Stock up on network contacts.",
+    "career_level": 2,
+    "is_misleading": false,
+    "hints_at": "event_organizational"
+  },
+  {
+    "id": "advice_006",
+    "coworker_name": "Gary from IT",
+    "dialogue": "Budget doesn't matter. I've been at zero budget for three quarters and nothing bad has happened. Well, except that time my entire team got absorbed into another org.",
+    "career_level": "any",
+    "is_misleading": true,
+    "hints_at": null
+  },
+  {
+    "id": "advice_007",
+    "coworker_name": "Aisha from Product",
+    "dialogue": "When energy gets low, the project events start piling up. It's like the universe knows you can't handle more work and sends it anyway. Take PTO before you hit 25.",
+    "career_level": 2,
+    "is_misleading": false,
+    "hints_at": "event_project"
+  },
+  {
+    "id": "advice_008",
+    "coworker_name": "Marcus from Legal",
+    "dialogue": "I've noticed that people with really high reputation start attracting political events. The higher you climb, the more targets appear on your back.",
+    "career_level": 3,
+    "is_misleading": false,
+    "hints_at": "event_political"
+  },
+  {
+    "id": "advice_009",
+    "coworker_name": "Tiffany from HR",
+    "dialogue": "Totally off the record — if your morale drops below 30, we start getting notifications. And by notifications I mean your manager gets an email about 'flight risk assessment.'",
+    "career_level": "any",
+    "is_misleading": false,
+    "hints_at": "event_hr"
+  },
+  {
+    "id": "advice_010",
+    "coworker_name": "Kevin from Finance",
+    "dialogue": "The real power move is to never network. Networking is for people who can't let their work speak for itself. Just keep your head down.",
+    "career_level": 1,
+    "is_misleading": true,
+    "hints_at": null
+  },
+  {
+    "id": "advice_011",
+    "coworker_name": "Jasmine from Design",
+    "dialogue": "Mentoring someone is honestly the best side quest. One week, five energy, and you get a network contact plus a morale boost. It's basically free.",
+    "career_level": 2,
+    "is_misleading": false,
+    "hints_at": "side_quest_mentor"
+  },
+  {
+    "id": "advice_012",
+    "coworker_name": "Reginald from Strategy",
+    "dialogue": "The board presentation landmark is no joke. I've seen directors walk in with three approaches and still get blindsided. Make sure your network is solid — connections save careers.",
+    "career_level": 3,
+    "is_misleading": false,
+    "hints_at": "landmark_board_presentation"
+  },
+  {
+    "id": "advice_013",
+    "coworker_name": "Susan from Facilities",
+    "dialogue": "I heard from someone in the C-suite that the acquisition is definitely happening next quarter. Or maybe it was the quarter after. Or maybe it was just a rumor from the parking lot.",
+    "career_level": "any",
+    "is_misleading": true,
+    "hints_at": null
+  },
+  {
+    "id": "advice_014",
+    "coworker_name": "Dmitri from Data Science",
+    "dialogue": "Statistically speaking, three consecutive segments on crunch adds an extra morale penalty. The math doesn't lie — pace yourself or pay the tax.",
+    "career_level": 2,
+    "is_misleading": false,
+    "hints_at": "pace_crunch_penalty"
+  },
+  {
+    "id": "advice_015",
+    "coworker_name": "Courtney from Comms",
+    "dialogue": "Don't bother with the blog post side quest. Writing never helped anyone's career. I mean, except for that VP who got promoted after her thought leadership series went viral.",
+    "career_level": "any",
+    "is_misleading": true,
+    "hints_at": null
+  },
+  {
+    "id": "advice_016",
+    "coworker_name": "Travis from DevOps",
+    "dialogue": "If all your resources are above 50%, you get a thriving bonus — 25% boost to gains from positive events. It's worth keeping everything balanced rather than maxing one stat.",
+    "career_level": 1,
+    "is_misleading": false,
+    "hints_at": "thriving_bonus"
+  },
+  {
+    "id": "advice_017",
+    "coworker_name": "Melissa from Recruiting",
+    "dialogue": "The product launch is coming up and I've heard the challenge involves either presenting aggressively or padding your numbers. High budget unlocks a safer option — like hiring a consultant.",
+    "career_level": 2,
+    "is_misleading": false,
+    "hints_at": "landmark_product_launch"
+  },
+  {
+    "id": "advice_018",
+    "coworker_name": "Brent from Customer Success",
+    "dialogue": "My cousin's friend's manager said that reputation literally doesn't matter until level 4. You can totally let it tank early and recover later.",
+    "career_level": 1,
+    "is_misleading": true,
+    "hints_at": null
+  },
+  {
+    "id": "advice_019",
+    "coworker_name": "Nina from Analytics",
+    "dialogue": "When your network drops below 3, leadership events start firing more often. It's like being without allies makes you vulnerable to every management shakeup.",
+    "career_level": 3,
+    "is_misleading": false,
+    "hints_at": "event_leadership"
+  },
+  {
+    "id": "advice_020",
+    "coworker_name": "Oscar from Platform",
+    "dialogue": "The conference talk quest is expensive — two weeks and 10 energy — but the reputation and network gains are worth it if you're gunning for promotion criteria.",
+    "career_level": 3,
+    "is_misleading": false,
+    "hints_at": "side_quest_conference"
+  },
+  {
+    "id": "advice_021",
+    "coworker_name": "Wendy from Operations",
+    "dialogue": "I always take the sustainable pace. Sure it's slower, but only 1-2 events per segment versus 3-4 on crunch. Less chaos, more control.",
+    "career_level": "any",
+    "is_misleading": false,
+    "hints_at": "pace_sustainable"
+  },
+  {
+    "id": "advice_022",
+    "coworker_name": "Brad from BD",
+    "dialogue": "Energy at zero is fine, they just make you take a week off. It's basically free PTO! I deliberately burn all my energy every segment. Life hack.",
+    "career_level": "any",
+    "is_misleading": true,
+    "hints_at": null
+  },
+  {
+    "id": "advice_023",
+    "coworker_name": "Lakshmi from Security",
+    "dialogue": "The reorg challenge at level 3 is brutal. You need to either lobby your skip-level, wait it out, network to safety, or hire an executive coach. Network above 6 really helps.",
+    "career_level": 3,
+    "is_misleading": false,
+    "hints_at": "landmark_challenge_reorg"
+  },
+  {
+    "id": "advice_024",
+    "coworker_name": "Derek from QA",
+    "dialogue": "I've been doing the 'take a course' side quest every landmark. The extra response options for future events are clutch at higher levels.",
+    "career_level": 2,
+    "is_misleading": false,
+    "hints_at": "side_quest_course"
+  },
+  {
+    "id": "advice_025",
+    "coworker_name": "Patricia from the Board",
+    "dialogue": "When you get to level 4, you'll have to choose: play it safe with internal promotion or jump ship. Internal is guaranteed if you meet the criteria. Jumping is risky but... legendary.",
+    "career_level": 4,
+    "is_misleading": false,
+    "hints_at": "final_path_choice"
+  },
+  {
+    "id": "advice_026",
+    "coworker_name": "Hector from the Cafeteria",
+    "dialogue": "I overhear everything in this break room. The annual review landmark? Three people got fired last year. Keep your reputation above 60 or you're toast.",
+    "career_level": "any",
+    "is_misleading": false,
+    "hints_at": "landmark_annual_review"
+  },
+  {
+    "id": "advice_027",
+    "coworker_name": "Zach from Growth",
+    "dialogue": "Reputation above 75 unlocks bonus response options for political events. High rep is basically a superpower in the corporate world.",
+    "career_level": 3,
+    "is_misleading": false,
+    "hints_at": "reputation_bonus_options"
+  },
+  {
+    "id": "advice_028",
+    "coworker_name": "Fiona from the Other Office",
+    "dialogue": "My psychic told me that if you reach week 80 without making executive, the universe aligns against you. Something about acquisitions eliminating mid-level roles.",
+    "career_level": 4,
+    "is_misleading": false,
+    "hints_at": "career_plateau_timer"
+  },
+  {
+    "id": "advice_029",
+    "coworker_name": "Roger from Compliance",
+    "dialogue": "Side quests have diminishing returns. After two of the same type in one level, rewards drop by half. After four, they disappear entirely. Diversify your activities.",
+    "career_level": "any",
+    "is_misleading": false,
+    "hints_at": "side_quest_diminishing"
+  },
+  {
+    "id": "advice_030",
+    "coworker_name": "Amber from Social Media",
+    "dialogue": "Honestly? Just accept every favor exchange. The coworkers always give you a great deal. I've never been ripped off. Not once. Okay maybe once. Or five times.",
+    "career_level": "any",
+    "is_misleading": true,
+    "hints_at": null
+  },
+  {
+    "id": "advice_031",
+    "coworker_name": "Jerome from Architecture",
+    "dialogue": "The offsite retreat landmark is actually pretty chill. Good place to network and take a breather. But watch out — social events tend to spike right after.",
+    "career_level": 2,
+    "is_misleading": false,
+    "hints_at": "landmark_offsite_retreat"
+  },
+  {
+    "id": "advice_032",
+    "coworker_name": "Helen from Talent",
+    "dialogue": "If your combined network and reputation are below 50 during a layoff event, you're gone. That's the formula. Keep those numbers up.",
+    "career_level": 3,
+    "is_misleading": false,
+    "hints_at": "layoff_survival"
+  },
+  {
+    "id": "advice_033",
+    "coworker_name": "Phil from Nowhere",
+    "dialogue": "I've been at this company for 47 years and the secret to success is to never make eye contact with anyone above director level. Trust me on this one.",
+    "career_level": "any",
+    "is_misleading": true,
+    "hints_at": null
+  },
+  {
+    "id": "advice_034",
+    "coworker_name": "Yuki from Research",
+    "dialogue": "The jump ship path at level 4 — your success rate goes up with network and reputation. Each network point above 5 adds 2%, each rep point above 60 adds 1%. Max caps at 80%.",
+    "career_level": 4,
+    "is_misleading": false,
+    "hints_at": "final_path_jump_ship"
+  },
+  {
+    "id": "advice_035",
+    "coworker_name": "Mike from the Parking Garage",
+    "dialogue": "You know what really impresses leadership? Spending all your budget on side quests. Shows initiative. Don't worry about the budget review coming up.",
+    "career_level": "any",
+    "is_misleading": true,
+    "hints_at": null
+  },
+  {
+    "id": "advice_036",
+    "coworker_name": "Danielle from Product",
+    "dialogue": "At level 5 the events get seriously hard. Make sure you've taken some courses for extra response options. Those unlock paths that can save your career at crunch time.",
+    "career_level": 4,
+    "is_misleading": false,
+    "hints_at": "side_quest_course"
+  }
+]

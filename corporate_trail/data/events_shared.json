@@ -1,0 +1,750 @@
+[
+  {
+    "id": "evt_manager_leaves",
+    "name": "Manager Leaves Suddenly",
+    "category": "leadership",
+    "description": "Your manager just announced they're leaving for 'an exciting new opportunity.' Translation: they found a better-paying job. The team Slack channel is a mix of congratulations emojis and barely concealed panic.",
+    "choices": [
+      {
+        "description": "Apply for their position",
+        "primary_outcome": {"reputation": 10, "energy": -10},
+        "secondary_outcome": {"reputation": -5, "morale": -10},
+        "primary_narrative": "You threw your hat in the ring and leadership noticed. The skip-level called it 'refreshing initiative.' Your calendar is now 80% interviews.",
+        "secondary_narrative": "You applied, but so did everyone else. The role went to an external hire who 'brings fresh perspective.' Your application is now a PDF nobody will open again."
+      },
+      {
+        "description": "Keep your head down and wait for the new boss",
+        "primary_outcome": {"morale": -5, "energy": 5},
+        "secondary_outcome": {"reputation": -10, "morale": -10},
+        "primary_narrative": "You rode out the chaos like a seasoned corporate surfer. The new boss arrived, said 'I'm not changing anything,' and promptly changed everything.",
+        "secondary_narrative": "While you waited, the power vacuum filled with people who weren't waiting. You're now reporting to someone who started three months after you."
+      },
+      {
+        "description": "Network aggressively with skip-level leadership",
+        "primary_outcome": {"network": 1, "energy": -5},
+        "secondary_outcome": {"reputation": -10, "energy": -10},
+        "primary_narrative": "Your casual coffee chats with the VP paid off. You're now on their radar as 'someone with potential.' The word 'leadership' appeared in your last feedback.",
+        "secondary_narrative": "Your networking blitz was a bit too aggressive. The VP described you to HR as 'very persistent' which is corporate for 'please make them stop emailing me.'"
+      },
+      {
+        "description": "React with a thumbs-up emoji and go back to scrolling Reddit",
+        "primary_outcome": {"reputation": -8, "morale": -5},
+        "secondary_outcome": {"reputation": -15, "morale": -12},
+        "primary_narrative": "Nobody noticed your lack of reaction. You spent the afternoon deep in r/antiwork and felt nothing. Leadership noticed your disengagement though.",
+        "secondary_narrative": "Your complete indifference was actually noticed by the VP who was watching reactions. You're now on the 'low engagement' watchlist."
+      }
+    ],
+    "difficulty_level": 1,
+    "scene_key": "event/managers_office"
+  },
+  {
+    "id": "evt_new_director_vision",
+    "name": "New Director Has 'A Vision'",
+    "category": "leadership",
+    "description": "A new director has arrived and immediately scheduled a 90-minute all-hands to share their 'transformational vision.' The deck has 47 slides. Slide 3 is a stock photo of a mountain with the word 'SYNERGY' in Impact font.",
+    "choices": [
+      {
+        "description": "Enthusiastically volunteer for their new initiative",
+        "primary_outcome": {"reputation": 10, "energy": -15},
+        "secondary_outcome": {"morale": -10, "energy": -20},
+        "primary_narrative": "Your hand shot up first and the director remembered your name. You're now point person on 'Project Catalyst' which has no budget but unlimited visibility.",
+        "secondary_narrative": "You volunteered and got assigned to a doomed initiative. Three weeks in, the director pivoted to a new vision. You're still holding the bag on the old one."
+      },
+      {
+        "description": "Ask pointed questions about execution during Q&A",
+        "primary_outcome": {"reputation": 5, "morale": 5},
+        "secondary_outcome": {"reputation": -15, "morale": -5},
+        "primary_narrative": "Your question about 'measurable milestones' made the director pause, then nod approvingly. You're now seen as the team's strategic thinker.",
+        "secondary_narrative": "Your 'pointed question' came across as 'hostile challenge' in a room full of nodding heads. The director now refers to you as 'the skeptic' — not affectionately."
+      },
+      {
+        "description": "Nod politely and continue doing your actual job",
+        "primary_outcome": {"energy": 5, "morale": -5},
+        "secondary_outcome": {"reputation": -5, "morale": -10},
+        "primary_narrative": "You mastered the art of looking engaged while mentally reorganizing your Jira backlog. Another meeting survived, soul mostly intact.",
+        "secondary_narrative": "Your glazed expression during the vision talk was captured in a screenshot someone posted in #random. The director asked your manager if you're 'aligned.'"
+      },
+      {
+        "description": "Align your current project with their buzzwords",
+        "primary_outcome": {"reputation": 15, "budget": 10},
+        "secondary_outcome": {"morale": -10, "reputation": -5},
+        "primary_narrative": "You renamed your project using the director's favorite terms and suddenly got budget approval that was denied three times before. The corporate game plays itself.",
+        "secondary_narrative": "You tried to rebrand your project with buzzwords but the director saw through it. 'This isn't synergy, this is a relabel,' they said in the review. Awkward silence followed."
+      }
+    ],
+    "difficulty_level": 2,
+    "scene_key": "event/managers_office"
+  },
+  {
+    "id": "evt_skip_level_meeting",
+    "name": "Skip-Level Meeting",
+    "category": "leadership",
+    "description": "Your boss's boss wants to 'grab coffee and chat.' Your manager swears it's routine. Your Slack DMs suggest otherwise. Three coworkers have already texted you 'good luck' with no further context.",
+    "choices": [
+      {
+        "description": "Be completely transparent about team challenges",
+        "primary_outcome": {"reputation": 10, "network": 1},
+        "secondary_outcome": {"reputation": -15, "morale": -10},
+        "primary_narrative": "Your honesty was refreshing. The skip-level said 'finally, someone who tells it straight.' Your manager got some awkward questions at their next 1:1 though.",
+        "secondary_narrative": "Your transparency was a bit too transparent. Everything you said was forwarded to your manager with the subject line 'FYI — concerns raised.' Lunch is now awkward."
+      },
+      {
+        "description": "Deflect with corporate platitudes and big smiles",
+        "primary_outcome": {"morale": -5, "energy": -5},
+        "secondary_outcome": {"reputation": -10, "morale": -5},
+        "primary_narrative": "You said 'great culture' and 'exciting roadmap' twelve times each. The meeting ended with zero information exchanged. Corporate equilibrium maintained.",
+        "secondary_narrative": "Your empty platitudes were so obvious that the skip-level wrote 'disengaged?' in their notes. You smiled your way into irrelevance."
+      },
+      {
+        "description": "Use the meeting to pitch your own ideas",
+        "primary_outcome": {"reputation": 15, "energy": -10},
+        "secondary_outcome": {"reputation": -10, "morale": -15},
+        "primary_narrative": "You pitched your initiative and the skip-level loved it. 'Why hasn't anyone brought this to me before?' they asked. Your manager is going to have questions.",
+        "secondary_narrative": "You tried to pitch your project but the skip-level wanted to talk about team dynamics, not your side hustle. They left thinking you're 'not a team player.'"
+      },
+      {
+        "description": "Reschedule three times and hope they forget about it",
+        "primary_outcome": {"reputation": -10, "morale": -5},
+        "secondary_outcome": {"reputation": -18, "network": -1},
+        "primary_narrative": "They didn't forget, but they did lose interest. The meeting eventually happened over a rushed 15 minutes where nothing of substance was discussed.",
+        "secondary_narrative": "Your third reschedule triggered a 'is everything okay?' email from HR. The skip-level mentioned your name in a leadership meeting — not in a good context."
+      }
+    ],
+    "difficulty_level": 2,
+    "scene_key": "event/managers_office"
+  },
+  {
+    "id": "evt_manager_takes_credit",
+    "name": "Manager Takes Credit",
+    "category": "leadership",
+    "description": "You just watched your manager present YOUR slides to the VP — word for word, including the typo on slide 7. They even used your joke about quarterly projections. The VP loved it. Your manager is now cc'ing you on 'great work team!' emails.",
+    "choices": [
+      {
+        "description": "Confront your manager privately",
+        "primary_outcome": {"morale": 10, "reputation": 5},
+        "secondary_outcome": {"reputation": -10, "morale": -15},
+        "primary_narrative": "You had The Talk. Your manager awkwardly agreed to 'share visibility going forward.' They didn't apologize, but your name appeared on the next deck. Progress.",
+        "secondary_narrative": "Your manager got defensive and called it 'a team effort.' Now every interaction has an undercurrent of tension. Your 1:1s are 15 minutes shorter."
+      },
+      {
+        "description": "Document everything and bide your time",
+        "primary_outcome": {"morale": -5, "reputation": 5},
+        "secondary_outcome": {"morale": -15, "energy": -5},
+        "primary_narrative": "You started a quiet paper trail. Timestamps, email forwards to yourself, shared doc edit histories. Patience is a strategy — a soul-crushing one, but a strategy.",
+        "secondary_narrative": "You documented everything but the resentment ate at you. Three weeks of 'biding your time' turned into three weeks of declining motivation and passive-aggressive commit messages."
+      },
+      {
+        "description": "Send a 'reply all' clarifying your contribution",
+        "primary_outcome": {"reputation": 15, "network": 1},
+        "secondary_outcome": {"reputation": -20, "morale": -10},
+        "primary_narrative": "Your tactful 'building on my original analysis' reply-all was chef's kiss. The VP connected the dots. Your manager's smile became very fixed.",
+        "secondary_narrative": "Your reply-all came across as petty. The VP's response was 'let's discuss offline' which is corporate for 'you both look bad now.' HR scheduled a mediation."
+      },
+      {
+        "description": "Mute the email thread and stare blankly at the wall",
+        "primary_outcome": {"morale": -12, "reputation": -8},
+        "secondary_outcome": {"morale": -18, "reputation": -15},
+        "primary_narrative": "You achieved a new level of corporate detachment. The wall stared back. Somewhere, your manager got a spot bonus for 'your' work. You felt nothing.",
+        "secondary_narrative": "Your thousand-yard stare became noticeable. A coworker asked if you were okay. You said 'fine' in a tone that convinced absolutely nobody."
+      }
+    ],
+    "difficulty_level": 3,
+    "scene_key": "event/managers_office"
+  },
+  {
+    "id": "evt_team_building_offsite",
+    "name": "Mandatory Team Building",
+    "category": "social",
+    "description": "HR has organized a mandatory 'team bonding experience.' The agenda includes trust falls, an escape room, and something called 'vulnerability circles.' The Slack thread has 47 messages, all just the eyes emoji.",
+    "choices": [
+      {
+        "description": "Go all-in and be the most enthusiastic person there",
+        "primary_outcome": {"morale": 10, "network": 1},
+        "secondary_outcome": {"reputation": -5, "energy": -10},
+        "primary_narrative": "Your trust fall was legendary. Your escape room leadership earned you a new ally. Worth the sore muscles.",
+        "secondary_narrative": "You went too hard on the karaoke and someone recorded it. The video is now in the #random channel with 47 reactions."
+      },
+      {
+        "description": "Attend but emotionally check out",
+        "primary_outcome": {"energy": -5, "morale": -5},
+        "secondary_outcome": {"reputation": -10, "morale": -10},
+        "primary_narrative": "You were physically present but mentally updating your grocery list. Nobody noticed. The vulnerability circle passed you by like a gentle breeze of forced intimacy.",
+        "secondary_narrative": "Your emotional absence was more noticeable than you thought. The facilitator called on you during the sharing circle and your blank stare became a team meme."
+      },
+      {
+        "description": "Claim a conflicting client meeting",
+        "primary_outcome": {"energy": 10, "morale": 5},
+        "secondary_outcome": {"reputation": -15, "network": -1},
+        "primary_narrative": "Your fake calendar conflict worked perfectly. You spent the afternoon at a coffee shop in peace while your team did trust falls without you. Living the dream.",
+        "secondary_narrative": "HR checked the meeting room bookings. There was no client meeting. Your manager got a notification. The word 'accountability' appeared in your next 1:1 agenda."
+      },
+      {
+        "description": "Skip it entirely and just keep working at your desk",
+        "primary_outcome": {"reputation": -10, "morale": -5, "energy": -5},
+        "secondary_outcome": {"reputation": -20, "network": -1, "morale": -10},
+        "primary_narrative": "You stayed at your desk like a corporate ghost. When the team returned, sunburned and bonded, they looked at you differently. 'You missed the trust falls,' they said, like it mattered.",
+        "secondary_narrative": "Your absence was noted in the HR engagement tracker. The team bonded — partly over discussing why you didn't show up. You're now 'that person.'"
+      }
+    ],
+    "difficulty_level": 1,
+    "scene_key": "event/break_room"
+  },
+  {
+    "id": "evt_holiday_party",
+    "name": "The Holiday Party",
+    "category": "social",
+    "description": "It's the annual holiday party. Open bar. The CFO is doing karaoke. Someone from accounting is crying in the bathroom. Your skip-level is standing alone by the shrimp cocktail looking approachable for the first time ever.",
+    "choices": [
+      {
+        "description": "Network strategically with senior leadership",
+        "primary_outcome": {"network": 1, "reputation": 10},
+        "secondary_outcome": {"reputation": -10, "morale": -5},
+        "primary_narrative": "You navigated the shrimp cocktail networking circuit flawlessly. The VP remembered your name AND your project. That never happens sober.",
+        "secondary_narrative": "Your networking attempt collided with the open bar. You told the CFO your 'real thoughts' about Q3 planning. Monday is going to be interesting."
+      },
+      {
+        "description": "Let loose and actually have fun",
+        "primary_outcome": {"morale": 15, "energy": 5},
+        "secondary_outcome": {"reputation": -15, "morale": -10},
+        "primary_narrative": "For one glorious evening, you forgot about OKRs and sprint velocity. You danced, you laughed, you felt human. The hangover was worth it.",
+        "secondary_narrative": "You had too much fun. The photos are circulating. Your dance moves are now a GIF in the engineering Slack. Your manager saw it and simply typed '...'."
+      },
+      {
+        "description": "Make a brief appearance and leave early",
+        "primary_outcome": {"energy": 5, "morale": 5},
+        "secondary_outcome": {"reputation": -5, "network": -1},
+        "primary_narrative": "You did the Irish goodbye perfectly. Showed face, grabbed a drink, vanished by 8 PM. Home in pajamas before the karaoke started. Peak efficiency.",
+        "secondary_narrative": "You left so early that people thought you never came. 'Were you even there?' became the running joke. The one time face time mattered, you were watching Netflix."
+      },
+      {
+        "description": "Become the unofficial party photographer for social media",
+        "primary_outcome": {"reputation": 5, "network": 1},
+        "secondary_outcome": {"morale": -10, "energy": -10},
+        "primary_narrative": "Your photos ended up on the company LinkedIn. The marketing team reposted them. You're now the go-to 'culture content creator.' Not the title you wanted, but visibility is visibility.",
+        "secondary_narrative": "You spent the entire party behind a phone screen capturing moments you weren't part of. The loneliness hit different when you scrolled through 200 photos of other people having fun."
+      }
+    ],
+    "difficulty_level": 1,
+    "scene_key": "event/break_room"
+  },
+  {
+    "id": "evt_microwave_fish",
+    "name": "Someone Microwaved Fish",
+    "category": "social",
+    "description": "The break room smells like a harbor at low tide. Someone microwaved salmon for lunch. Again. The passive-aggressive signs about 'considerate food choices' have multiplied. A petition is forming. People are choosing sides.",
+    "choices": [
+      {
+        "description": "Send a diplomatically-worded all-hands email about break room etiquette",
+        "primary_outcome": {"reputation": 5, "morale": 5},
+        "secondary_outcome": {"reputation": -5, "morale": -5},
+        "primary_narrative": "Your email struck the perfect tone between 'we're all adults' and 'please stop.' The fish person actually apologized. You're now the break room diplomat.",
+        "secondary_narrative": "Your email accidentally started an all-hands thread about food freedom vs. shared spaces. It's 73 replies deep. Someone brought up veganism. HR is involved now."
+      },
+      {
+        "description": "Just eat at your desk and avoid the conflict entirely",
+        "primary_outcome": {"energy": -5, "morale": -5},
+        "secondary_outcome": {"morale": -10, "energy": -5},
+        "primary_narrative": "You retreated to your desk with a sad sandwich. The fish smell followed you like a haunting. You ate in silence, crumbs falling into your keyboard. This is fine.",
+        "secondary_narrative": "Eating at your desk became your new normal. You missed three spontaneous conversations that led to project opportunities. The isolation crept in like fish smell through a vent."
+      },
+      {
+        "description": "Buy an air freshener and become the office hero",
+        "primary_outcome": {"morale": 10, "budget": -5},
+        "secondary_outcome": {"reputation": 5, "morale": 5},
+        "primary_narrative": "You appeared with a Febreze can like a freshness knight. The break room erupted in applause. Someone nominated you for the quarterly culture award. Over air freshener.",
+        "secondary_narrative": "Your air freshener was appreciated but now everyone expects you to solve break room problems. You've become the unofficial facilities liaison. This wasn't the promotion you wanted."
+      },
+      {
+        "description": "Walk the other way and hope no one asks your opinion",
+        "primary_outcome": {"reputation": -5, "morale": -8},
+        "secondary_outcome": {"reputation": -12, "morale": -15},
+        "primary_narrative": "You U-turned so fast you nearly spilled your coffee. The fish smell lingered in your memory. Your coworkers' group chat is debating the crisis without you. Blissful irrelevance.",
+        "secondary_narrative": "Your dramatic retreat was witnessed by the exact person who microwaved the fish. They took it personally. You now have an enemy over salmon. Corporate life."
+      }
+    ],
+    "difficulty_level": 1,
+    "scene_key": "event/break_room"
+  },
+  {
+    "id": "evt_potluck_forgot",
+    "name": "The Potluck Disaster",
+    "category": "social",
+    "description": "It's the team potluck and you completely forgot to bring something. Everyone else has homemade dishes with name cards. Karen brought her 'famous' seven-layer dip. You're standing there with your laptop bag and a guilty expression.",
+    "choices": [
+      {
+        "description": "Rush to the nearest store and buy something fancy",
+        "primary_outcome": {"budget": -10, "reputation": 5},
+        "secondary_outcome": {"reputation": -5, "budget": -10},
+        "primary_narrative": "You returned with artisanal crackers and imported cheese. 'Oh, you shouldn't have!' they said. You literally had no choice. Your wallet weeps.",
+        "secondary_narrative": "You came back with grocery store sushi that nobody touched. The price tag was still on it. Karen's seven-layer dip watched judgmentally from across the table."
+      },
+      {
+        "description": "Claim you signed up for napkins and plastic forks",
+        "primary_outcome": {"morale": -5, "reputation": -5},
+        "secondary_outcome": {"reputation": -10, "morale": -10},
+        "primary_narrative": "Your napkin excuse held up — barely. Someone squinted at the sign-up sheet but said nothing. You served yourself a generous plate with the confidence of a contributor.",
+        "secondary_narrative": "Karen checked the sign-up sheet. 'There's no napkins column,' she announced to the room. The silence that followed was deafening. You ate your plate in shame."
+      },
+      {
+        "description": "Own it with humor and offer to do cleanup duty",
+        "primary_outcome": {"morale": 5, "reputation": 5},
+        "secondary_outcome": {"morale": -5, "energy": -5},
+        "primary_narrative": "Your self-deprecating joke about 'bringing my appetite' actually landed. Cleanup duty was easy and people respected the accountability. Well played.",
+        "secondary_narrative": "Your joke didn't land and the cleanup took two hours. You scrubbed Karen's seven-layer dip dish while everyone else went back to their desks. Character building."
+      },
+      {
+        "description": "Quietly grab a plate and slip back to your desk before anyone notices",
+        "primary_outcome": {"reputation": -8, "morale": -5},
+        "secondary_outcome": {"reputation": -15, "network": -1},
+        "primary_narrative": "You executed a flawless plate-and-retreat maneuver. Nobody saw. You ate stolen potluck food at your desk like a corporate raccoon. Mission accomplished.",
+        "secondary_narrative": "Karen saw you. Karen always sees. 'Didn't bring anything but you're first in line?' she said loud enough for the whole floor to hear. Your reputation preceded your next meeting."
+      }
+    ],
+    "difficulty_level": 1,
+    "scene_key": "event/break_room"
+  },
+  {
+    "id": "evt_project_canceled",
+    "name": "Project Canceled",
+    "category": "project",
+    "description": "The project you've been working on for three months has been canceled. The email says 'strategic reprioritization.' Your team lead says 'it happens.' Your commit history says 847 changes that will never see production.",
+    "choices": [
+      {
+        "description": "Volunteer to lead the replacement project",
+        "primary_outcome": {"reputation": 15, "energy": -15},
+        "secondary_outcome": {"reputation": 5, "morale": -15},
+        "primary_narrative": "You rose from the ashes of the canceled project like a corporate phoenix. Leadership loved the initiative. Now you just have to actually deliver this time.",
+        "secondary_narrative": "You volunteered but the replacement project was also vaguely defined. You're now leading something nobody can explain in one sentence. History may repeat itself."
+      },
+      {
+        "description": "Ask to be reassigned to a stable, boring project",
+        "primary_outcome": {"morale": -5, "energy": 10},
+        "secondary_outcome": {"reputation": -10, "morale": -10},
+        "primary_narrative": "You landed on the maintenance team for the legacy billing system. Nothing exciting, nothing cancellable. You traded glory for stability and your cortisol thanked you.",
+        "secondary_narrative": "You asked for boring and got it. The 'stable project' turned out to be on life support with one foot in deprecation. You traded one sinking ship for a slower-sinking ship."
+      },
+      {
+        "description": "Write a retrospective documenting what went wrong",
+        "primary_outcome": {"reputation": 10, "morale": 5},
+        "secondary_outcome": {"reputation": -5, "energy": -10},
+        "primary_narrative": "Your retro doc became required reading for PMs. 'If only we'd listened to this earlier,' the VP said. You turned a failure into a thought leadership piece.",
+        "secondary_narrative": "Your retrospective was thorough but nobody read it. It lives in a Confluence page with zero views, a monument to organizational amnesia."
+      },
+      {
+        "description": "Reply 'noted' to the cancellation email and do nothing",
+        "primary_outcome": {"reputation": -10, "morale": -8},
+        "secondary_outcome": {"reputation": -15, "morale": -15},
+        "primary_narrative": "Your one-word reply radiated an energy that made people uncomfortable. You sat at your desk, project-less, waiting. Eventually someone assigned you to something. Eventually.",
+        "secondary_narrative": "Your 'noted' reply became a meme in the team chat. Days passed without assignment. Your calendar was empty. You became the corporate equivalent of a ghost ship."
+      }
+    ],
+    "difficulty_level": 2,
+    "scene_key": "event/managers_office"
+  },
+  {
+    "id": "evt_deadline_moved_up",
+    "name": "Deadline Moved Up",
+    "category": "project",
+    "description": "The client just moved the deadline up by three weeks. No scope reduction. No additional resources. Your PM's response was 'we'll need to be creative with our time.' Translation: weekends are canceled.",
+    "choices": [
+      {
+        "description": "Rally the team for an all-out sprint",
+        "primary_outcome": {"reputation": 10, "energy": -20, "morale": -10},
+        "secondary_outcome": {"reputation": 5, "energy": -25, "morale": -15},
+        "primary_narrative": "You gave the Braveheart speech in standup. The team rallied. Weekends were sacrificed. You shipped on time and everyone got a $25 DoorDash gift card as thanks.",
+        "secondary_narrative": "You rallied the team but the sprint broke everyone. Two people called in sick. One updated their LinkedIn to 'Open to Work.' You shipped, but at what cost."
+      },
+      {
+        "description": "Push back with data showing it's impossible",
+        "primary_outcome": {"morale": 10, "reputation": 5},
+        "secondary_outcome": {"reputation": -15, "budget": -10},
+        "primary_narrative": "Your capacity analysis spreadsheet was irrefutable. The deadline got pushed back two weeks. Your PM said 'good catch' like they hadn't caused the problem.",
+        "secondary_narrative": "Your data-driven pushback was labeled 'not being a team player.' The deadline stayed. The client got what they wanted. You got a reputation for saying no."
+      },
+      {
+        "description": "Quietly cut corners on quality",
+        "primary_outcome": {"energy": 5, "morale": -5},
+        "secondary_outcome": {"reputation": -20, "morale": -15},
+        "primary_narrative": "You shipped on time with strategic shortcuts. The test coverage dropped to 12% but nobody checks that metric anyway. Probably fine. Almost certainly fine.",
+        "secondary_narrative": "Your corner-cutting came back with a vengeance. Production bugs piled up post-launch. The post-mortem has your name on four of the root causes. Oops."
+      },
+      {
+        "description": "Escalate to your skip-level with a risk assessment",
+        "primary_outcome": {"reputation": 10, "network": 1},
+        "secondary_outcome": {"reputation": -10, "morale": -10},
+        "primary_narrative": "Your risk assessment was professional, data-backed, and terrifying. The skip-level intervened. Resources appeared. You're now known as someone who 'manages up well.'",
+        "secondary_narrative": "Your escalation was seen as going over your manager's head. The skip-level forwarded it right back down with 'handle this.' Now your manager has feelings about it."
+      }
+    ],
+    "difficulty_level": 3,
+    "scene_key": "event/managers_office"
+  },
+  {
+    "id": "evt_scope_creep",
+    "name": "Scope Creep",
+    "category": "project",
+    "description": "The stakeholder says 'just one more feature' for the fifth time this sprint. Each 'small addition' has doubled the complexity. Your sprint board now looks like a CVS receipt. The original two-week project is entering month four.",
+    "choices": [
+      {
+        "description": "Document the scope changes and request more resources",
+        "primary_outcome": {"budget": 10, "reputation": 5},
+        "secondary_outcome": {"reputation": -5, "energy": -10},
+        "primary_narrative": "Your scope change log was so thorough it became exhibit A in the budget review. Resources were approved. The stakeholder looked slightly embarrassed. Satisfying.",
+        "secondary_narrative": "You documented everything but leadership said 'work smarter, not harder.' No new resources. Your documentation now serves as a monument to ignored warnings."
+      },
+      {
+        "description": "Say yes and figure it out somehow",
+        "primary_outcome": {"reputation": 5, "energy": -15, "morale": -10},
+        "secondary_outcome": {"morale": -20, "energy": -20},
+        "primary_narrative": "You said yes again. And again. The features shipped through sheer willpower and energy drinks. Your code is held together with duct tape and prayers.",
+        "secondary_narrative": "You kept saying yes until your sprint board collapsed under its own weight. You missed the deadline anyway. Turns out 'figuring it out' has limits."
+      },
+      {
+        "description": "Firmly push back with a priority matrix",
+        "primary_outcome": {"morale": 10, "reputation": 10},
+        "secondary_outcome": {"reputation": -10, "budget": -5},
+        "primary_narrative": "Your priority matrix made the stakeholder choose. They could have features A, B, or C — not all three. They hated it. They respected it. The project shipped clean.",
+        "secondary_narrative": "Your pushback was firm but the stakeholder escalated to your VP. The features went back in. Your matrix is now a decoration in a doc nobody opens."
+      },
+      {
+        "description": "Ignore the feature requests and mark them as 'backlog'",
+        "primary_outcome": {"reputation": -10, "morale": -5},
+        "secondary_outcome": {"reputation": -18, "morale": -12},
+        "primary_narrative": "You backlodged everything into the void. The stakeholder didn't check for weeks. By then, they'd forgotten half their requests. Backlog: the graveyard of bad ideas.",
+        "secondary_narrative": "The stakeholder checked the board and saw their 'urgent' requests collecting dust in backlog. The escalation email was CC'd to three VPs. Your inbox is on fire."
+      }
+    ],
+    "difficulty_level": 2,
+    "scene_key": "event/managers_office"
+  },
+  {
+    "id": "evt_production_outage",
+    "name": "Production Outage at 2am",
+    "category": "project",
+    "description": "Your phone lights up at 2am. PagerDuty. The production system is down. Customers are tweeting. The VP of Engineering is in the incident channel typing '...' ominously. Your cat is judging you from the foot of the bed.",
+    "choices": [
+      {
+        "description": "Jump on immediately and lead the incident response",
+        "primary_outcome": {"reputation": 15, "energy": -20},
+        "secondary_outcome": {"reputation": 10, "energy": -25, "morale": -10},
+        "primary_narrative": "You had the system back up by 3:47 AM. The VP posted a personal thank-you in the channel. Your cat was unimpressed but leadership was grateful.",
+        "secondary_narrative": "You jumped on but the fix took until 6 AM. You saved the day, barely. The post-mortem revealed it was a config change someone else made. You lost sleep for their mistake."
+      },
+      {
+        "description": "Acknowledge but let the on-call engineer handle it",
+        "primary_outcome": {"energy": -5, "morale": -5},
+        "secondary_outcome": {"reputation": -15, "morale": -10},
+        "primary_narrative": "You acknowledged the alert, offered support, and let the on-call handle it. The system was back up by 4 AM. You watched from bed, half-awake, guilt partially managed.",
+        "secondary_narrative": "The on-call engineer struggled alone for two hours. In the post-mortem, someone asked 'where was the team?' Your acknowledgement without action was noted."
+      },
+      {
+        "description": "Pretend you didn't see the alert until morning",
+        "primary_outcome": {"energy": 5, "morale": 5},
+        "secondary_outcome": {"reputation": -20, "morale": -15},
+        "primary_narrative": "You slept soundly. By morning, the incident was resolved and the post-mortem was already written. Your name wasn't on it. Nobody asked. Lucky break.",
+        "secondary_narrative": "Your phone showed you read the notification at 2:03 AM. The incident channel shows you went offline at 2:04 AM. The timestamps don't lie. Neither does your manager's expression on Monday."
+      },
+      {
+        "description": "Turn your phone to Do Not Disturb and roll over",
+        "primary_outcome": {"reputation": -12, "energy": -5},
+        "secondary_outcome": {"reputation": -20, "morale": -10},
+        "primary_narrative": "You slept like a baby. Meanwhile, the VP posted 'where is everyone??' in the incident channel at 2:17 AM. Your name was mentioned twelve times.",
+        "secondary_narrative": "You slept great, but the outage turned into a full post-mortem. Your absence was noted in the 'lessons learned' section. Twice."
+      }
+    ],
+    "difficulty_level": 3,
+    "scene_key": "event/managers_office"
+  },
+  {
+    "id": "evt_performance_review_surprise",
+    "name": "Surprise Performance Review",
+    "category": "hr",
+    "description": "It's performance review time. You thought you were crushing it. Your manager 'meets expectations' you across the board. The self-assessment you spent four hours writing has been reduced to a single bullet point. 'Meets expectations' is apparently not the compliment you thought it was.",
+    "choices": [
+      {
+        "description": "Request specific examples and push for a higher rating",
+        "primary_outcome": {"reputation": 10, "morale": 5},
+        "secondary_outcome": {"reputation": -5, "morale": -15},
+        "primary_narrative": "You pushed back with receipts. Your manager fumbled through vague justifications, then quietly bumped you to 'exceeds' on two categories. Squeaky wheel, meet grease.",
+        "secondary_narrative": "You pushed back but your manager doubled down. 'Meets expectations is good,' they insisted. The conversation ended with both of you pretending it went well. It didn't."
+      },
+      {
+        "description": "Accept it gracefully and ask what 'exceeds' looks like",
+        "primary_outcome": {"morale": -5, "reputation": 5},
+        "secondary_outcome": {"morale": -15, "energy": -5},
+        "primary_narrative": "You took the high road and asked for a growth plan. Your manager seemed relieved you didn't fight it. You now have vague targets that move every quarter.",
+        "secondary_narrative": "You accepted gracefully but inside, something broke. The 'exceeds expectations' criteria your manager described would require cloning yourself. The system is rigged."
+      },
+      {
+        "description": "Start documenting everything for next cycle",
+        "primary_outcome": {"energy": -10, "reputation": 5},
+        "secondary_outcome": {"morale": -10, "energy": -15},
+        "primary_narrative": "You created a 'brag doc' and started logging wins weekly. It's tedious but next review cycle, you'll have a novel-length list of achievements. Bureaucracy meets preparedness.",
+        "secondary_narrative": "You started documenting but the overhead drained you. Every small task now needs a journal entry. You're spending more time proving you work than actually working."
+      },
+      {
+        "description": "Immediately update your LinkedIn and start interviewing",
+        "primary_outcome": {"morale": 10, "network": 1},
+        "secondary_outcome": {"reputation": -10, "energy": -10},
+        "primary_narrative": "Your LinkedIn went from 'quiet' to 'Open to Work' in 4.7 seconds. Three recruiters reached out by Tuesday. Nothing like rejected performance reviews to fuel career moves.",
+        "secondary_narrative": "You updated LinkedIn but your manager saw the activity notification. Your next 1:1 has 'career conversation' on the agenda. The tension is palpable."
+      }
+    ],
+    "difficulty_level": 2,
+    "scene_key": "event/hr_room"
+  },
+  {
+    "id": "evt_mandatory_training",
+    "name": "Mandatory Compliance Training",
+    "category": "hr",
+    "description": "HR has assigned mandatory training: 'Synergy in the Digital Workplace: A 3-Hour Journey.' The video is from 2019. The quiz at the end asks if you completed the training. The honor system has never felt so hollow.",
+    "choices": [
+      {
+        "description": "Actually pay attention and take notes",
+        "primary_outcome": {"energy": -10, "reputation": 5},
+        "secondary_outcome": {"morale": -10, "energy": -15},
+        "primary_narrative": "You learned that 'synergy' has seventeen definitions, none of them useful. But you aced the quiz legitimately and HR flagged you as 'highly engaged.' Worth something, maybe.",
+        "secondary_narrative": "You paid attention for three hours and retained nothing. The information was so generic it actively replaced useful knowledge in your brain. A net negative for humanity."
+      },
+      {
+        "description": "Play it at 2x speed while doing real work",
+        "primary_outcome": {"energy": -5, "morale": -5},
+        "secondary_outcome": {"reputation": -10, "morale": -5},
+        "primary_narrative": "Chipmunk-voiced compliance training played in one tab while you shipped actual features in another. Multitasking at its most corporate. Quiz passed.",
+        "secondary_narrative": "You accidentally unmuted during a Zoom call and everyone heard the sped-up compliance narration. 'Were you doing the training during our meeting?' Your manager was not amused."
+      },
+      {
+        "description": "Skip to the quiz and guess your way through",
+        "primary_outcome": {"energy": 5, "morale": 5},
+        "secondary_outcome": {"reputation": -15, "morale": -10},
+        "primary_narrative": "You speed-ran the quiz in 4 minutes. 80% correct. The system doesn't track how long you spent on the video. This loophole will close eventually, but not today.",
+        "secondary_narrative": "You failed the quiz and had to retake the entire training. Turns out 'all of the above' isn't always the answer. HR sent a follow-up email. With your manager CC'd."
+      },
+      {
+        "description": "Ignore the reminder emails until HR escalates to your manager",
+        "primary_outcome": {"reputation": -10, "morale": -8},
+        "secondary_outcome": {"reputation": -15, "morale": -12},
+        "primary_narrative": "You ignored it for two weeks until your manager messaged 'hey, can you knock out that training today? HR is on my case.' You did it in 12 minutes. Everyone moved on.",
+        "secondary_narrative": "Your noncompliance made it to an HR dashboard. Your manager got pinged. Their message was: 'Just do it. Please.' The 'please' carried significant passive-aggressive weight."
+      }
+    ],
+    "difficulty_level": 1,
+    "scene_key": "event/hr_room"
+  },
+  {
+    "id": "evt_open_enrollment",
+    "name": "Open Enrollment Confusion",
+    "category": "hr",
+    "description": "It's open enrollment season. The benefits portal looks like it was designed in 2003. You have 72 hours to choose between 14 health plans with names like 'FlexGuard Premium Plus' and 'ValueCare Essential Select.' The comparison chart requires a PhD in actuarial science.",
+    "choices": [
+      {
+        "description": "Spend hours researching to find the optimal plan",
+        "primary_outcome": {"budget": 10, "energy": -15},
+        "secondary_outcome": {"budget": 5, "energy": -15, "morale": -10},
+        "primary_narrative": "After six hours of spreadsheet analysis, you found a plan that saves $200/month with the same coverage. The ROI on your time investment was questionable but the savings are real.",
+        "secondary_narrative": "You researched for hours but the plans are intentionally confusing. You picked one that seemed optimal, then discovered the deductible resets quarterly. The fine print always wins."
+      },
+      {
+        "description": "Pick whatever your coworker recommends",
+        "primary_outcome": {"energy": 5, "morale": 5},
+        "secondary_outcome": {"budget": -15, "morale": -10},
+        "primary_narrative": "Your coworker's recommendation was solid. 'I've been on this plan three years, never had an issue.' You enrolled in 5 minutes. Sometimes trust is the optimal strategy.",
+        "secondary_narrative": "Your coworker's plan was optimized for their situation — married, two kids, frequent flyer. You're single and never go to the doctor. You're now paying for coverage you'll never use."
+      },
+      {
+        "description": "Just keep last year's plan and hope for the best",
+        "primary_outcome": {"morale": -5, "energy": 5},
+        "secondary_outcome": {"budget": -10, "morale": -10},
+        "primary_narrative": "Last year's plan auto-renewed. Nothing changed. You saved yourself hours of existential dread over deductibles. Inertia is an underrated life strategy.",
+        "secondary_narrative": "Last year's plan went up 30% in premiums and you didn't notice until January's paycheck was lighter. The auto-renewal worked against you this time."
+      },
+      {
+        "description": "Let the deadline pass and end up on whatever the default is",
+        "primary_outcome": {"budget": -10, "morale": -8},
+        "secondary_outcome": {"budget": -15, "morale": -15},
+        "primary_narrative": "You missed the deadline. The default plan is... fine. It exists. You have health insurance, which is more than you can say about your attention to administrative deadlines.",
+        "secondary_narrative": "The default plan is the most expensive option with the worst coverage. It's designed for people who don't read emails. You are those people. Your paycheck noticed immediately."
+      }
+    ],
+    "difficulty_level": 1,
+    "scene_key": "event/hr_room"
+  },
+  {
+    "id": "evt_culture_survey",
+    "name": "The 'Anonymous' Culture Survey",
+    "category": "hr",
+    "description": "HR sends out an 'anonymous' culture survey. The email assures you responses are confidential. The survey URL contains your employee ID. Your manager mentioned they can see 'team-level trends.' Your gut says this is a trap. Your inbox says it's mandatory.",
+    "choices": [
+      {
+        "description": "Be brutally honest about everything",
+        "primary_outcome": {"morale": 15, "reputation": 5},
+        "secondary_outcome": {"reputation": -15, "morale": -10},
+        "primary_narrative": "You wrote three paragraphs of constructive truth. It felt cathartic. Your manager's behavior mysteriously improved the next quarter. Correlation? Maybe. Satisfaction? Definitely.",
+        "secondary_narrative": "Your 'anonymous' feedback was somehow traced back. Your manager started every 1:1 with 'I read some interesting survey results.' The air quotes were audible."
+      },
+      {
+        "description": "Give all 5-star ratings and move on",
+        "primary_outcome": {"energy": 5, "morale": -10},
+        "secondary_outcome": {"morale": -15, "reputation": -5},
+        "primary_narrative": "Five stars across the board. You lied to a Google Form and felt hollow inside. But it took 90 seconds and nobody will ever ask follow-up questions. Efficient dishonesty.",
+        "secondary_narrative": "Your all-5-stars response was flagged as 'suspiciously positive' by the survey analytics tool. HR scheduled a follow-up 'engagement check-in.' Your dishonesty created more work."
+      },
+      {
+        "description": "Provide carefully worded constructive feedback",
+        "primary_outcome": {"reputation": 10, "morale": 5},
+        "secondary_outcome": {"reputation": -5, "morale": -5},
+        "primary_narrative": "Your feedback was diplomatic yet substantive. HR quoted your response (anonymously) in the results presentation as 'a thoughtful perspective.' You felt seen without being exposed.",
+        "secondary_narrative": "Your carefully worded feedback was too careful. It said nothing actionable and got lumped into 'generally positive' sentiments. Three hours of wordsmithing wasted on corporate noise."
+      },
+      {
+        "description": "Delete the email and claim you never received it",
+        "primary_outcome": {"reputation": -8, "morale": -5},
+        "secondary_outcome": {"reputation": -15, "morale": -12},
+        "primary_narrative": "You claimed email issues. IT confirmed your inbox works fine. But by then, the survey window closed. You dodged the trap through pure incompetence theater.",
+        "secondary_narrative": "HR resent the survey directly to you with read receipts enabled. Your manager followed up. You took it at 11:59 PM on the deadline and gave all 3-stars. The worst possible outcome for everyone."
+      }
+    ],
+    "difficulty_level": 2,
+    "scene_key": "event/hr_room"
+  },
+  {
+    "id": "evt_priorities_change",
+    "name": "Priorities Just Changed",
+    "category": "leadership",
+    "description": "Your team lead calls an emergency standup. Leadership has decided to pivot mid-sprint. Everything you've been working on for the last three weeks is now 'low priority.' The new priority? Something nobody's heard of until this morning.",
+    "choices": [
+      {
+        "description": "Adapt quickly and start the new work immediately",
+        "primary_outcome": {"energy": -15, "reputation": 10},
+        "secondary_outcome": {"energy": -20, "morale": -10},
+        "primary_narrative": "You pivoted on a dime and leadership noticed. Your adaptability earned you visibility, even if your calendar is now a disaster.",
+        "secondary_narrative": "You tried to adapt but the context switching fried your brain. Three half-finished things and nothing to show for any of them."
+      },
+      {
+        "description": "Push back and explain why the current work matters",
+        "primary_outcome": {"reputation": 5, "morale": 5},
+        "secondary_outcome": {"reputation": -15, "morale": -5},
+        "primary_narrative": "Your data-backed pushback actually worked. They compromised on a phased transition. Your team respects you for standing up.",
+        "secondary_narrative": "Leadership didn't appreciate the pushback. You've been labeled 'resistant to change' in someone's mental model. That sticks."
+      },
+      {
+        "description": "Keep working on the old stuff and hope no one notices",
+        "primary_outcome": {"morale": 5, "energy": 5, "reputation": -10},
+        "secondary_outcome": {"reputation": -20, "morale": -15},
+        "primary_narrative": "You quietly kept delivering on the original plan. Nobody checked for two weeks. When they finally noticed, the old work was done and oddly... useful.",
+        "secondary_narrative": "Your manager asked for a status update on the new priority. You had nothing. The silence in that Zoom call was deafening."
+      },
+      {
+        "description": "Nod along in the meeting and immediately open LinkedIn",
+        "primary_outcome": {"reputation": -8, "morale": -10, "energy": -5},
+        "secondary_outcome": {"reputation": -15, "morale": -15, "network": -1},
+        "primary_narrative": "You zoned out entirely. The pivot came and went. You're still employed but increasingly invisible. Your LinkedIn connections are growing though.",
+        "secondary_narrative": "Your disengagement was visible on camera. Someone screenshotted your glazed expression and it's now a meme in the team channel."
+      }
+    ],
+    "difficulty_level": 2,
+    "scene_key": "event/managers_office"
+  },
+  {
+    "id": "evt_back_to_back_meetings",
+    "name": "Back-to-Back Meetings All Day",
+    "category": "project",
+    "description": "Your calendar is completely blocked from 8 AM to 5 PM. Seven meetings. Zero breaks. By 3 PM you've forgotten what your actual job is. The meetings are about meetings you had last week about meetings you'll have next week.",
+    "choices": [
+      {
+        "description": "Endure the meeting marathon",
+        "primary_outcome": {"energy": -15, "morale": -10},
+        "secondary_outcome": {"energy": -20, "morale": -15},
+        "primary_narrative": "You survived. Nine hours of talking in circles. You accomplished nothing but you were 'present' and that's what matters apparently.",
+        "secondary_narrative": "By meeting seven you started involuntarily nodding off. Someone noticed. The recording captured your head bob at minute forty-three."
+      }
+    ],
+    "difficulty_level": 1,
+    "scene_key": "event/desk_chaos"
+  },
+  {
+    "id": "evt_zoom_fatigue",
+    "name": "All-Day Zoom Fatigue",
+    "category": "project",
+    "description": "Seven hours of video calls. Your face hurts from fake smiling. You've said 'can you hear me?' fourteen times. Your cat walked across your keyboard during the VP presentation. The 'you're on mute' counter hit double digits.",
+    "choices": [
+      {
+        "description": "There's nothing you can do but survive",
+        "primary_outcome": {"energy": -15, "morale": -10},
+        "secondary_outcome": {"energy": -20, "morale": -15, "reputation": -5},
+        "primary_narrative": "You made it through with your camera on the whole time. Your eyes are bloodshot and your neck is permanently craned forward, but you're alive.",
+        "secondary_narrative": "Your internet cut out during the most important call. When you reconnected, the decision had already been made without you."
+      }
+    ],
+    "difficulty_level": 1,
+    "scene_key": "event/desk_chaos"
+  },
+  {
+    "id": "evt_meeting_email",
+    "name": "Meeting That Could Have Been an Email",
+    "category": "social",
+    "description": "Forty-five minutes of your life you'll never get back. The entire meeting was to announce something that was already in the newsletter. There were sixteen people on the call. Someone asked a question at minute forty-four.",
+    "choices": [
+      {
+        "description": "Sit through it and silently scream",
+        "primary_outcome": {"energy": -5, "morale": -5},
+        "secondary_outcome": {"energy": -10, "morale": -10},
+        "primary_narrative": "You multitasked through the whole thing and nobody noticed. Forty-five minutes of your life gone, but at least you cleared some Slack messages.",
+        "secondary_narrative": "You got called on for your opinion right when you were zoning out. Your improvised answer made no sense and everyone knew it."
+      }
+    ],
+    "difficulty_level": 1,
+    "scene_key": "event/break_room"
+  },
+  {
+    "id": "evt_fire_drill",
+    "name": "Fire Drill / Building Evacuation",
+    "category": "social",
+    "description": "The alarm goes off at 2:47 PM. Everyone shuffles to the parking lot. Facilities insists this is 'not a drill' until twenty minutes later when it turns out someone burned popcorn on the third floor. Again.",
+    "choices": [
+      {
+        "description": "Stand in the parking lot and wait",
+        "primary_outcome": {"energy": -5, "morale": -5},
+        "secondary_outcome": {"energy": -5, "morale": -10, "reputation": -5},
+        "primary_narrative": "You stood outside for thirty minutes making awkward small talk with people you only know from Slack avatars. At least the weather was nice.",
+        "secondary_narrative": "You forgot your laptop inside and spent the whole evacuation panicking about unsaved work. When you got back, your machine had restarted for updates."
+      }
+    ],
+    "difficulty_level": 1,
+    "scene_key": "event/break_room"
+  },
+  {
+    "id": "evt_vpn_down",
+    "name": "VPN Is Down",
+    "category": "project",
+    "description": "The VPN is down. IT says they're 'investigating.' That was three hours ago. You can't access anything — not email, not Jira, not the codebase. You are a highly paid professional staring at a loading spinner.",
+    "choices": [
+      {
+        "description": "Wait it out and refresh the status page obsessively",
+        "primary_outcome": {"energy": -5, "morale": -10},
+        "secondary_outcome": {"energy": -10, "morale": -15},
+        "primary_narrative": "Four hours later, it came back. You lost an entire afternoon. The IT post-mortem blamed 'a configuration change' which means someone pushed to prod on a Friday.",
+        "secondary_narrative": "It was down the entire day. You technically couldn't work but your manager still asked why you didn't 'find other things to do.' Like what? Whittle?"
+      }
+    ],
+    "difficulty_level": 1,
+    "scene_key": "event/desk_chaos"
+  },
+  {
+    "id": "evt_allhands_overtime",
+    "name": "Mandatory All-Hands Runs Two Hours Over",
+    "category": "hr",
+    "description": "The monthly all-hands was supposed to be one hour. It's now hour three. The CEO is doing a live Q&A and someone asked about the company's 'five-year vision.' Everyone who has a 'hard stop' already left. You don't have that courage.",
+    "choices": [
+      {
+        "description": "Stay until the bitter end",
+        "primary_outcome": {"energy": -10, "morale": -5},
+        "secondary_outcome": {"energy": -15, "morale": -10},
+        "primary_narrative": "You stayed for all three hours. The CEO noticed and gave you a nod. Whether that nod means anything remains to be seen. Your afternoon is gone.",
+        "secondary_narrative": "You stayed, but your camera caught you yawning at a particularly inspiring moment about 'culture.' Someone screenshot it."
+      }
+    ],
+    "difficulty_level": 1,
+    "scene_key": "event/break_room"
+  }
+]
