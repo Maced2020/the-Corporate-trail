@@ -41,9 +41,9 @@ PACE_WEEKS: dict[str, int] = {
 }
 
 PACE_ENERGY_DRAIN: dict[str, int] = {
-    "sustainable": 5,
-    "hustle": 15,
-    "crunch": 25,
+    "sustainable": 3,
+    "hustle": 10,
+    "crunch": 20,
 }
 
 PACE_MORALE_DRAIN: dict[str, int] = {
@@ -71,8 +71,8 @@ WLB_MORALE_MODIFIER: dict[str, int] = {
 }
 
 WLB_ENERGY_MODIFIER: dict[str, int] = {
-    "generous_pto": 5,     # Recovers 5 energy per segment
-    "standard": 0,
+    "generous_pto": 12,    # Recovers 12 energy per segment
+    "standard": 5,         # Recovers 5 energy per segment
     "all_in": -5,          # Loses 5 additional energy per segment
 }
 
@@ -256,7 +256,7 @@ SECONDARY_OUTCOME_PROBABILITY: float = 0.30
 # =============================================================================
 
 ENERGY_EXHAUSTION_REST_WEEKS: int = 1
-ENERGY_EXHAUSTION_RECOVERY: int = 15
+ENERGY_EXHAUSTION_RECOVERY: int = 30
 
 
 # =============================================================================
@@ -270,7 +270,7 @@ RESUPPLY_BUDGET_GAIN: int = 15
 RESUPPLY_BUDGET_REP_THRESHOLD: int = 40  # Must be > 40
 
 RESUPPLY_PTO_MORALE_GAIN: int = 20
-RESUPPLY_PTO_ENERGY_GAIN: int = 15
+RESUPPLY_PTO_ENERGY_GAIN: int = 25
 RESUPPLY_PTO_WEEKS: int = 2
 
 
