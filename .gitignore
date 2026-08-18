@@ -32,3 +32,10 @@ env/
 
 # Kiro spec metadata
 .kiro/specs/**/.meta.json
+
+# Reference materials (not part of the game)
+AppleWin1.14.2/
+The-Oregon-Trail_Apple-II_EN/
+assets/SCENE_LIST.md
+assets/scenes/README.md
+data/EVENT_IDEAS.md

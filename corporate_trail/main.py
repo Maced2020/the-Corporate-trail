@@ -1183,70 +1183,171 @@ def handle_challenge(
     engine: GameEngine,
     arrival,
 ) -> None:
-    """Handle a mandatory landmark challenge."""
+    """Handle a mandatory landmark challenge using data from landmarks.json."""
     state = engine.state
 
     landmark_scene = scene_system.get_scene_for_context(
         {"type": "landmark", "name": arrival.landmark_type}
     )
 
-    window.render_game_screen(state, landmark_scene, "MANDATORY CHALLENGE!")
+    # Find the matching challenge from the landmarks data
+    challenge_data = _get_challenge_for_landmark(engine, arrival.landmark_name)
+
+    if challenge_data is None:
+        # Fallback if no matching challenge found
+        challenge_data = _get_random_challenge(engine)
+
+    # Show challenge name and description
+    window.render_game_screen(state, landmark_scene, f"CHALLENGE: {challenge_data['name']}")
+    text_renderer.render_bordered_box(challenge_data["description"], 10, 5, 760)
+
     text_renderer.render_text(
-        "A high-stakes challenge blocks your path. Choose your approach:",
-        TextRenderer.DARK_NAVY,
-        (20, 10),
+        "Press SPACE BAR to see your options...", TextRenderer.DARK_NAVY, (20, 100)
+    )
+    window.flip()
+    input_handler.wait_for_key(window.screen)
+
+    # Show approaches
+    approaches = challenge_data["approaches"]
+    window.render_game_screen(state, landmark_scene, f"CHALLENGE: {challenge_data['name']}")
+    text_renderer.render_text(
+        "Choose your approach:", TextRenderer.DARK_NAVY, (20, 5)
     )
 
-    # Define challenge approaches (simplified — data-driven in full version)
-    approaches = [
-        {
-            "description": "Play it safe (low risk, low reward)",
-            "risk_level": "low",
-            "resource_cost": {"energy": 5},
-            "time_cost": 1,
-            "base_failure_probability": 0.15,
-            "success_reward": {"reputation": 5, "morale": 5},
-            "failure_penalty": {"reputation": -5},
-            "network_discount": False,
-        },
-        {
-            "description": "Balanced approach (medium risk, medium reward)",
-            "risk_level": "medium",
-            "resource_cost": {"energy": 10},
-            "time_cost": 1,
-            "base_failure_probability": 0.35,
-            "success_reward": {"reputation": 10, "budget": 10},
-            "failure_penalty": {"reputation": -10, "morale": -10},
-            "network_discount": True,
-        },
-        {
-            "description": "Go all in (high risk, high reward)",
-            "risk_level": "high",
-            "resource_cost": {"energy": 15, "budget": 10},
-            "time_cost": 2,
-            "base_failure_probability": 0.55,
-            "success_reward": {"reputation": 20, "network": 1, "morale": 10},
-            "failure_penalty": {"reputation": -20, "morale": -15},
-            "network_discount": True,
-        },
-    ]
-
+    y = 30
     for i, approach in enumerate(approaches):
-        text_renderer.render_text(
-            f"{i + 1}. {approach['description']}",
-            TextRenderer.DARK_NAVY,
-            (20, 45 + i * 25),
-        )
+        # Skip budget-gated options if player doesn't qualify
+        if approach.get("requires_budget") and state.resources.budget < approach["requires_budget"]:
+            text_renderer.render_text(
+                f"{i + 1}. [LOCKED - Need Budget > {approach['requires_budget']}]",
+                TextRenderer.RED,
+                (20, y),
+            )
+        else:
+            risk = approach.get("risk_level", "medium")
+            text_renderer.render_text(
+                f"{i + 1}. {approach['description']} [{risk} risk]",
+                TextRenderer.DARK_NAVY,
+                (20, y),
+            )
+        y += 22
 
     window.flip()
 
-    choice = input_handler.get_numbered_choice(3, window.screen, text_renderer)
-    chosen_approach = approaches[choice - 1]
+    # Get choice — validate budget-gated options
+    while True:
+        choice = input_handler.get_numbered_choice(len(approaches), window.screen, text_renderer)
+        chosen_approach = approaches[choice - 1]
+        if chosen_approach.get("requires_budget") and state.resources.budget < chosen_approach["requires_budget"]:
+            # Re-render and re-prompt
+            window.render_game_screen(state, landmark_scene, f"CHALLENGE: {challenge_data['name']}")
+            text_renderer.render_text(
+                "That option requires more Budget. Choose another:",
+                TextRenderer.RED,
+                (20, 5),
+            )
+            y = 30
+            for i, approach in enumerate(approaches):
+                if approach.get("requires_budget") and state.resources.budget < approach["requires_budget"]:
+                    text_renderer.render_text(
+                        f"{i + 1}. [LOCKED - Need Budget > {approach['requires_budget']}]",
+                        TextRenderer.RED,
+                        (20, y),
+                    )
+                else:
+                    risk = approach.get("risk_level", "medium")
+                    text_renderer.render_text(
+                        f"{i + 1}. {approach['description']} [{risk} risk]",
+                        TextRenderer.DARK_NAVY,
+                        (20, y),
+                    )
+                y += 22
+            window.flip()
+        else:
+            break
 
     result = engine.execute_landmark_action(
         "landmark_challenge", approach=chosen_approach
     )
     show_action_result(window, landmark_scene, text_renderer, input_handler, result, state)
+
+
+def _get_challenge_for_landmark(engine: GameEngine, landmark_name: str) -> dict | None:
+    """Look up the challenge data matching the current landmark."""
+    import json
+    from pathlib import Path
+
+    data_dir = Path(__file__).resolve().parent / "data"
+    landmarks_path = data_dir / "landmarks.json"
+
+    if not landmarks_path.exists():
+        return None
+
+    with open(landmarks_path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    challenges = data.get("challenges", [])
+
+    # Try to match by landmark_id based on current state
+    # The landmark_id in challenges maps to landmark IDs like "l1_2", "l2_2", etc.
+    level = engine.state.career_level
+    landmark_idx = engine.state.landmarks_at_level  # already incremented by arrive_at_landmark
+    landmark_id = f"l{level}_{landmark_idx}"
+
+    for challenge in challenges:
+        if challenge.get("landmark_id") == landmark_id:
+            return challenge
+
+    # If no exact match, pick one appropriate for the career level
+    level_challenges = [c for c in challenges if f"l{level}_" in c.get("landmark_id", "")]
+    if level_challenges:
+        return engine.rng.choice(level_challenges)
+
+    # Final fallback: any challenge
+    if challenges:
+        return engine.rng.choice(challenges)
+
+    return None
+
+
+def _get_random_challenge(engine: GameEngine) -> dict:
+    """Return a fallback challenge if no data match is found."""
+    return {
+        "name": "Corporate Crisis",
+        "description": "An unexpected challenge has appeared. The stakes are high and leadership is watching. How will you handle it?",
+        "approaches": [
+            {
+                "description": "Play it safe and minimize risk",
+                "risk_level": "low",
+                "resource_cost": {"energy": 5},
+                "time_cost": 1,
+                "base_failure_probability": 0.15,
+                "success_reward": {"reputation": 5, "morale": 5},
+                "failure_penalty": {"reputation": -5},
+                "network_discount": False,
+            },
+            {
+                "description": "Take a balanced approach",
+                "risk_level": "medium",
+                "resource_cost": {"energy": 10},
+                "time_cost": 1,
+                "base_failure_probability": 0.30,
+                "success_reward": {"reputation": 10, "budget": 10},
+                "failure_penalty": {"reputation": -10, "morale": -10},
+                "network_discount": True,
+            },
+            {
+                "description": "Go all in — high risk, high reward",
+                "risk_level": "high",
+                "resource_cost": {"energy": 15, "budget": 10},
+                "time_cost": 2,
+                "base_failure_probability": 0.50,
+                "success_reward": {"reputation": 20, "network": 1, "morale": 10},
+                "failure_penalty": {"reputation": -20, "morale": -15},
+                "network_discount": True,
+            },
+        ],
+    }
 
 
 # =============================================================================
