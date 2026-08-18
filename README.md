@@ -1,5 +1,7 @@
 # The Corporate Trail
 
+> ⚠️ **This game is currently in active development and playtesting.** Features may be incomplete, unbalanced, or buggy. Expect frequent updates.
+
 A text-based strategy game inspired by the 1985 Apple II Oregon Trail, reimagined for the modern corporate world. Navigate a career from Junior Employee to Executive, managing resources and making decisions through random corporate events — all rendered in a retro pixel-art aesthetic using Python and pygame.
 
 ![Menu Screenshot](Corporate_Trail_pictures/Menu.png)
