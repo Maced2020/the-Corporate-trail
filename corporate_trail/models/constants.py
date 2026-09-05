@@ -173,11 +173,11 @@ SCORE_SIDE_QUEST_BONUS: int = 25
 SCORE_CHALLENGE_BONUS: int = 75
 
 # Speed bonuses (Requirement 20.6)
-SPEED_BONUS_THRESHOLD_FAST: int = 30      # Under 30 weeks
+SPEED_BONUS_THRESHOLD_FAST: int = 190     # Under 190 weeks
 SPEED_BONUS_FAST: int = 500
-SPEED_BONUS_THRESHOLD_MEDIUM: int = 40    # Under 40 weeks
+SPEED_BONUS_THRESHOLD_MEDIUM: int = 215   # Under 215 weeks
 SPEED_BONUS_MEDIUM: int = 300
-SPEED_BONUS_THRESHOLD_SLOW: int = 50      # Under 50 weeks
+SPEED_BONUS_THRESHOLD_SLOW: int = 235     # Under 235 weeks
 SPEED_BONUS_SLOW: int = 100
 
 # Education multipliers (Requirement 20.7)
@@ -212,7 +212,7 @@ RATING_THRESHOLDS: list[tuple[int, str]] = [
 LAYOFF_COMBINED_THRESHOLD: int = 50
 
 # Career plateau: exceed this many weeks without reaching level 5
-CAREER_PLATEAU_WEEKS: int = 80
+CAREER_PLATEAU_WEEKS: int = 240
 
 # Voluntary quit: morale below this threshold shows quit option
 QUIT_MORALE_THRESHOLD: int = 20

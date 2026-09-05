@@ -6,6 +6,7 @@ from corporate_trail.engine.loss_conditions import (
     check_loss_conditions,
     should_offer_quit,
 )
+from corporate_trail.models.constants import CAREER_PLATEAU_WEEKS
 from corporate_trail.models.game_state import GameState, PlayerResources
 
 
@@ -67,11 +68,11 @@ class TestCheckLossConditions:
         assert check_loss_conditions(state, layoff_event_active=False) is None
 
     def test_career_plateau_when_over_weeks_and_below_max_level(self):
-        """Requirement 6.5: 80+ weeks without level 5 triggers plateau."""
+        """Requirement 6.5: reaching the plateau week limit without level 5 triggers plateau."""
         state = GameState(
             resources=PlayerResources(morale=50, reputation=50, network=5, budget=50),
             career_level=4,
-            total_weeks=80,
+            total_weeks=CAREER_PLATEAU_WEEKS,
         )
         assert check_loss_conditions(state) == "career_plateau"
 
@@ -80,16 +81,16 @@ class TestCheckLossConditions:
         state = GameState(
             resources=PlayerResources(morale=50, reputation=50, network=5, budget=50),
             career_level=5,
-            total_weeks=100,
+            total_weeks=CAREER_PLATEAU_WEEKS + 20,
         )
         assert check_loss_conditions(state) is None
 
-    def test_no_career_plateau_under_80_weeks(self):
-        """No plateau if under 80 weeks even at low level."""
+    def test_no_career_plateau_under_limit(self):
+        """No plateau if under the plateau week limit even at low level."""
         state = GameState(
             resources=PlayerResources(morale=50, reputation=50, network=5, budget=50),
             career_level=1,
-            total_weeks=79,
+            total_weeks=CAREER_PLATEAU_WEEKS - 1,
         )
         assert check_loss_conditions(state) is None
 
